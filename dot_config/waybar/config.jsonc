@@ -1,0 +1,37 @@
+{
+  "reload_style_on_change": true,
+  "layer": "top",
+  "position": "top",
+  "spacing": 0,
+  "height": 26,
+  "include": [ "$XDG_CONFIG_HOME/waybar/modules/*json*", "$XDG_CONFIG_HOME/waybar/includes/includes.json"],
+  "modules-left": ["cpu", "memory", "idle_inhibitor", "clock", "custom/weather", "mpris", "custom/playerinfo", "custom/cava"],
+  "modules-center": ["hyprland/workspaces", "hyprland/window"],
+  "modules-right": [
+    "tray",
+    "network#bandwidth",
+    "bluetooth",
+    "pulseaudio",
+    "pulseaudio#microphone",
+    "custom/power"
+  ],
+   "tray": {
+    "icon-size": 14,
+    "spacing": 6
+  },
+  "backlight": {
+    "format": "{percent}% {icon}",
+    "format-icons": ["🌑", "🌘", "🌗", "🌖", "🌕"]
+  },
+  "custom/weather": {
+    "format": "{}°",
+    "tooltip": true,
+    "interval": 600,
+    "exec": "wttrbar --nerd --location Hadapsar",
+    "return-type": "json"
+  },
+  "hyprland/window": {
+    "format": "{}",
+    "max-length": 45
+  }
+}

@@ -1,0 +1,2299 @@
+: 1771899566:0;cd .config/hyde/themes
+: 1771899566:0;ls
+: 1771899597:0;nvim Catppuccin\ Mocha
+: 1771899619:0;google-chrome-canary
+: 1771899764:0;btop
+: 1771899767:0;htop
+: 1771899784:0;btop --force-utf 
+: 1771899809:0;cd .config
+: 1771899810:0;ls
+: 1771899815:0;cd hypr
+: 1771899816:0;ls
+: 1771899821:0;nvim .
+: 1771899880:0;hyprctl monitors
+: 1771900058:0;hyperctl dispatch reload
+: 1771900064:0;hyprctl dispatch reload
+: 1771900069:0;hyprctl dispatch
+: 1771900083:0;nvim .
+: 1771900143:0;cd ~/.local/share/hypr/
+: 1771900144:0;ls
+: 1771900150:0;nvim .
+: 1771900348:0;hyprctl dispatch exit
+: 1771900370:0;google-chrome-canary
+: 1771900452:0;cd HyDE
+: 1771900459:0;cd scripts
+: 1771900463:0;cd Scripts
+: 1771900469:0;git pull origin master
+: 1771900477:0;git fetch
+: 1771900480:0;git pull
+: 1771900493:0;./install.sh -r
+: 1771900601:0;ls
+: 1771900631:0;cd .config/hypr/
+: 1771900632:0;nvim .
+: 1771900665:0;hyprctl dispatch exit
+: 1771900689:0;cd .config/hypr/
+: 1771900691:0;nvim .
+: 1771900902:0;hyprctl dispatch exit
+: 1771901070:0;rofi
+: 1771901101:0;cd .config/hypr/
+: 1771901102:0;nvim .
+: 1771901159:0;hyprctl dispatch exit
+: 1771901181:0;ls
+: 1771901191:0;cd .config/hypr/
+: 1771901192:0;nvim .
+: 1771901303:0;google-chrome-canary
+: 1771901612:0;hyprctl dispatch exit
+: 1771901770:0;cd .config/hypr/
+: 1771901772:0;nvim .
+: 1771901820:0;hyprctl dispatch exit
+: 1771901861:0;cd .config/hypr/
+: 1771901862:0;nvim .
+: 1771902707:0;cd .config/hypr/
+: 1771902708:0;nvim .
+: 1771902805:0;cd ..
+: 1771902810:0;cd waybar
+: 1771902811:0;ls
+: 1771902813:0;nvim .
+: 1771903029:0;cd .config/hypr/
+: 1771903031:0;nvim .
+: 1771903527:0;systemctl status sddm.service
+: 1771903544:0;sudo systemctl disable --now sddm
+: 1771903591:0;hyprctl dispatch exit
+: 1771903617:0;cd .config/hypr/
+: 1771903620:0;nvim .
+: 1771904741:0;hyde-shell keybinds_hint c
+: 1771905532:0;ifje
+: 1771905560:0;ls
+: 1771905563:0;ls -l
+: 1771905565:0;ls -a
+: 1771905575:0;nvim .zshrc
+: 1771905631:0;fzf
+: 1771905740:0;cd Repos/Tez
+: 1771905748:0;lazygit
+: 1771906865:0;ls
+: 1771906879:0;cd ~/.config/waybar
+: 1771906881:0;nvim .
+: 1771907151:0;nvim .config/zsh/user.zsh
+: 1771907251:0;nvim .zshrc
+: 1771907294:0;nvim .oh-my-zsh
+: 1771907377:0;chsh -s /bin/bash
+: 1771907439:0;djff
+: 1771907497:0;hyprctl dispatch exit
+: 1771908134:0;ls
+: 1771908136:0;ls -la
+: 1771908153:0;nvim .zshenv
+: 1771908352:0;nvim .zshrc
+: 1771908396:0;cd .config/kitty
+: 1771908398:0;nvim .
+: 1771908452:0;ls
+: 1771908727:0;waybar.py --select
+: 1771908796:0;ls
+: 1771908811:0;waybar.py --select
+: 1771908862:0;locale -a
+: 1771908915:0;sudo nvim /etc/locale.gen
+: 1771908978:0;sudo locale-gen
+: 1771909075:0;ls
+: 1771909087:0;cd .config/zsh
+: 1771909088:0;ls
+: 1771909091:0;nvim .
+: 1771909233:0;cd .config/zsh
+: 1771909234:0;nvim .
+: 1771909639:0;cd .config/zsh
+: 1771909642:0;nvim .
+: 1771909673:0;cd .config/zsh
+: 1771909675:0;nvim .
+: 1771909746:0;hyprctl dispatch exit
+: 1771909900:0;com.ml4w.hyprlandsettings
+: 1771909916:0;yay -R ml4w
+: 1771909926:0;yay -R ml4w-rolling
+: 1771909997:0;yay -h
+: 1771910029:0;yay -R ml4w-hyprland-git
+: 1771910032:0;yay -R ml4w-hyprland
+: 1771910063:0;yay list
+: 1771910095:0;cd .config/fastfetch
+: 1771910096:0;ls
+: 1771910101:0;nvim .
+: 1771910178:0;fastfetch --gen-config-full
+: 1771910184:0;fastfetch --gen-config-full-force
+: 1771910192:0;ls
+: 1771910209:0;nvim .
+: 1771910228:0;flathub
+: 1771910234:0;flatpak
+: 1771910238:0;flatpak --hrlp
+: 1771910240:0;flatpak --help
+: 1771910278:0;flatpak list
+: 1771910327:0;flatpak uninstall com.ml4w.*
+: 1771910372:0;flatpak uninstall com.ml4w.calendar com.ml4w.dotfilesinstaller com.ml4w.hyprlandsettings com.ml4w.settings com.ml4w.sidebar com.ml4w.welcome
+: 1771910438:0;cd .config/waybar
+: 1771910439:0;ls
+: 1771910442:0;nvim .
+: 1771910606:0;cd ~/.config/hyde/
+: 1771910606:0;ls
+: 1771910608:0;nvim .
+: 1771910675:0;cd ~/.local/share/hyde
+: 1771910677:0;nvim .
+: 1771910805:0;cd .config/hypr/
+: 1771910806:0;nvim .
+: 1771911073:0;cd ~/.local/share/waybar/layouts/hyprdots
+: 1771911074:0;ls
+: 1771911078:0;nvim .
+: 1771911299:0;cd .config/waybar
+: 1771911300:0;ls
+: 1771911302:0;nvim .
+: 1771911313:0;ls -la
+: 1771911319:0;cd includes/
+: 1771911321:0;ls
+: 1771911327:0;cat includes.json
+: 1771911341:0;cd ~/.local/share/waybar/
+: 1771911341:0;ls
+: 1771911344:0;cd modules
+: 1771911344:0;ls
+: 1771911347:0;nvim .
+: 1771911813:0;cd .local/share/waybar/
+: 1771911815:0;ls
+: 1771911817:0;nvim .
+: 1771960999:0;ls
+: 1771961004:0;cd .local/share/waybar/
+: 1771961007:0;nvim .
+: 1771961081:0;wireplumber
+: 1771961103:0;pipewire
+: 1771961139:0;pipemixer
+: 1771961174:0;pulsemixer
+: 1771961204:0;wd
+: 1771961206:0;af
+: 1771961207:0;ef
+: 1771961208:0;v
+: 1771961209:0;213
+: 1771961210:0;eew
+: 1771961212:0;>V>F
+: 1771961216:0;pulsemixer
+: 1771961705:0;systemctl --user status pulseaudio\
+
+: 1771961772:0;pulseaudio -k
+: 1771961811:0;systemctl --user restart pulseaudio\
+
+: 1771961824:0;sudo pacman -S pulseaudio
+: 1771961857:0;pipemixer
+: 1771961863:0;pulsemixer
+: 1771961883:0;systemctl --user restart pulseaudio\
+
+: 1771961891:0;pulsemixer
+: 1771961928:0;systemctl --user status pulseaudio\
+
+: 1771961978:0;systemctl --user enable --now pulseaudio\
+
+: 1771962005:0;reboot
+: 1771962542:0;cd .config/hyde/themes/
+: 1771962543:0;ls
+: 1771962550:0;cd Graphite\ Mono/
+: 1771962551:0;ls
+: 1771962562:0;cd wallpapers
+: 1771962564:0;ls
+: 1771962568:0;nautilus .
+: 1771962736:0;waybar
+: 1771963161:0;shutdown
+: 1771963171:0;shutdown --now
+: 1771963175:0;shutdown -?
+: 1771963177:0;shutdown -h
+: 1771963192:0;ping 8.8.8.8
+: 1771990768:0;pipewire
+: 1771990815:0;systemctl --user enable --now pipewire\
+
+: 1771990863:0;systemctl status pulseaudio
+: 1771990873:0;sudo pacman -S pulseaudio
+: 1771990889:0;systemctl --user enable --now pulseaudio\
+
+: 1771990909:0;pipewire
+: 1771990917:0;systemctl status pipewire
+: 1771991014:0;sudo pacman -Rns pipewire
+: 1771991070:0;systemctl --user restart pipewire pipewire-pulse wireplumber\
+
+: 1771991087:0;wireplumber
+: 1771991101:0;sudo pacman -S pipewire-pulse
+: 1771991121:0;systemctl --user restart pipewire pipewire-pulse wireplumber\
+
+: 1771991143:0;systemctl --user enable --now pipewire pipewire-pulse wireplumber\
+
+: 1771991148:0;reboot
+: 1771991703:0;cd Repos/Rengine
+: 1771991708:0;cd Binaries
+: 1771991709:0;ls
+: 1771991711:0;./editor
+: 1771991805:0;lazygit
+: 1771991888:0;cd ~/.config/kitty
+: 1771991890:0;ls
+: 1771991895:0;nvim .
+: 1771992054:0;cd ~/.local/share/waybar/
+: 1771992055:0;nvim .
+: 1771992761:0;nvim .config/waybar
+: 1771993061:0;wiremix
+: 1771993079:0;sudo pacman -S wiremix
+: 1771993085:0;wiremix
+: 1771993379:0;nvim .config/hyde/
+: 1771997196:0;reboot
+: 1772125369:0;ls
+: 1772125375:0;cd F
+: 1772125377:0;f
+: 1772125381:0;F
+: 1772125387:0;cat F
+: 1772125395:0;rm F
+: 1772125396:0;ls
+: 1772125398:0;cd go
+: 1772125399:0;ls
+: 1772125403:0;cat pkg
+: 1772125407:0;cd pkg/
+: 1772125408:0;ls
+: 1772125410:0;cd mod
+: 1772125411:0;ls
+: 1772125416:0;cd ~
+: 1772125417:0;ls
+: 1772125424:0;nvim .
+: 1772125433:0;cd Repos/Tez
+: 1772125442:0;nvim .
+: 1772125554:0;cd ~
+: 1772125556:0;ls
+: 1772125563:0;cd .local/share/waybar/
+: 1772125565:0;nvim .
+: 1772125577:0;cd ~
+: 1772125577:0;ls
+: 1772125587:0;cd .config/hyde/
+: 1772125588:0;nvim .
+: 1772126739:0;hyde-shell weather
+: 1772126789:0;hyde-shell weather --help
+: 1772129419:0;cd ~
+: 1772129426:0;cd .local/share/waybar/
+: 1772129428:0;nvim .
+: 1772129598:0;cd ~
+: 1772129599:0;ls
+: 1772130701:0;cd Repos/Rengine
+: 1772130707:0;lazygit
+: 1772130791:0;kitten themes
+: 1772130861:0;ls
+: 1772130875:0;cd Repos/Rengine
+: 1772130877:0;ls
+: 1772130884:0;lazygit
+: 1772131003:0;ls
+: 1772131004:0;lsa
+: 1772131006:0;fe
+: 1772131019:0;nvim .zshrc
+: 1772131110:0;fastfetch -c all.jsonc
+: 1772131172:0;fastfetch --list-logos
+: 1772131208:0;fastfetch --print-logos
+: 1772131265:0;fastfetch --print-logo arch2
+: 1772131271:0;fastfetch --print-logo 
+: 1772131277:0;fastfetch --print-logos arch2
+: 1772131282:0;fastfetch --print-logos "arch2"
+: 1772131303:0;nvim .zshrc
+: 1772131431:0;fastfetch --logo "arch2"
+: 1772131435:0;fastfetch --logo "arch3"
+: 1772131443:0;fastfetch --list-logos
+: 1772131457:0;fastfetch --logo "zos"
+: 1772131464:0;fastfetch --logo zos
+: 1772131468:0;fastfetch --logo-zos
+: 1772131488:0;fastfetch --logo:zos
+: 1772131492:0;fastfetch --logo=zos
+: 1772131496:0;fastfetch --logozos
+: 1772131498:0;fastfetch --logo zos
+: 1772131552:0;fastfetch --logo "Zorin"
+: 1772131556:0;fastfetch --logo Zorin
+: 1772131623:0;cd Repos/Rengine
+: 1772131624:0;ls
+: 1772131628:0;nvim .
+: 1772138698:0;shutdown
+: 1772138704:0;shutdown -c
+: 1772138711:0;shutdown --help
+: 1772138755:0;shutdown -P
+: 1772138768:0;shutdown -c
+: 1772138772:0;shutdown --show
+: 1772161581:0;nvim .local/share/waybar/
+: 1772161868:0;nvim .config/waybar
+: 1772162113:0;cd ~/.icons
+: 1772162114:0;ls
+: 1772162117:0;cd default
+: 1772162118:0;ls
+: 1772162123:0;cat index.theme
+: 1772162459:0;nvim .config/hypr/
+: 1772162605:0;flatpak zenbrowser
+: 1772162610:0;flatpak zen
+: 1772167394:0;nvim .local/share/waybar
+: 1772167479:0;nvim .local/share/waybar/.
+: 1772167493:0;cd .local/share/waybar/
+: 1772167499:0;nvim .
+: 1772168652:0;cd ~/.config/waybar
+: 1772168653:0;ls
+: 1772168722:0;nvim .
+: 1772168908:0;cd ~/.local/share/waybar/
+: 1772168910:0;nvim .
+: 1772168990:0;cd ~/.config/waybar
+: 1772168994:0;nvim .
+: 1772169233:0;cd .local/share/waybar/
+: 1772169235:0;nvim .
+: 1772172275:0;btop --force-utf 
+: 1772172340:0;cd Repos/Rengine
+: 1772172342:0;nvim .
+: 1772177919:0;btop --force-utf 
+: 1772177953:0;cd Repos/Rengine
+: 1772177955:0;nvim .
+: 1772180856:0;cd .config/hypr
+: 1772180857:0;ls
+: 1772180859:0;nvim .
+: 1772200944:0;cd .config/kitty
+: 1772200945:0;ls
+: 1772200946:0;nvim .
+: 1772201023:0;btop --force-utf 
+: 1772222539:0;reboot
+: 1772260402:0;sudo pacman -S logseq
+: 1772260412:0;yay -S logseq
+: 1772260488:0;yay -S logseq-desktop
+: 1772263711:0;btop --force-utf 
+: 1772265110:0;cd Repos/Rengine
+: 1772265111:0;ls
+: 1772265115:0;nvim .
+: 1772265132:0;lazygit
+: 1772265139:0;ls
+: 1772265141:0;ls a
+: 1772265144:0;lsa
+: 1772265161:0;cd Repos/Rengine
+: 1772265164:0;lazygit
+: 1772285829:0;btop --force-utf 
+: 1772287204:0;cd .config/waybar
+: 1772287206:0;nvim .
+: 1772287402:0;cd ~/Repos/Rengine/
+: 1772287405:0;nvim .
+: 1772288336:0;cd .var/app/app.zen_browser.zen/.zen
+: 1772288357:0;ls
+: 1772288382:0;mkdir chrome
+: 1772288385:0;cd chrome
+: 1772288396:0;nvim userChrome.css
+: 1772288532:0;reboot
+: 1772288665:0;nwg-look
+: 1772288808:0;cd Repos/Rengine
+: 1772288810:0;nvim .
+: 1772289050:0;btop --force-utf 
+: 1772291702:0;cd Binaries
+: 1772291703:0;ls
+: 1772291706:0;./editor
+: 1772299112:0;cd ..
+: 1772299113:0;ls
+: 1772299114:0;cd ..
+: 1772299116:0;l
+: 1772299134:0;mkdir 
+: 1772299395:0;kitty --help
+: 1772299439:0;kitten themes
+: 1772299550:0;ls
+: 1772299559:0;cd Repos
+: 1772300851:0;ls
+: 1772300858:0;kitten themes
+: 1772300920:0;ls
+: 1772300931:0;cd Repos
+: 1772300932:0;ls
+: 1772323806:0;cd V
+: 1772323813:0;cd .
+: 1772323815:0;cd ..
+: 1772323817:0;cd V
+: 1772323820:0;cat V
+: 1772323824:0;rm V
+: 1772323825:0;ls
+: 1772323829:0;cd Repos
+: 1772323829:0;ls
+: 1772323879:0;nwg-look
+: 1772364998:0;reboot
+: 1772430956:0;cd .config/hypr
+: 1772430961:0;ls
+: 1772430965:0;nvim .
+: 1772452836:0;cd ~/Repos/Rengine/
+: 1772452839:0;nvim .
+: 1772455075:0;mkdir Playground
+: 1772455078:0;cd Playground/
+: 1772455086:0;nvim test.cpp
+: 1772455112:0;g++ test.cpp -std=c++23 -O3
+: 1772455117:0;./a.out
+: 1772455134:0;nvim test.cpp
+: 1772455196:0;g++ test.cpp -std=c++23 -O3
+: 1772455199:0;./a.out
+: 1772455260:0;btop --force-utf 
+: 1772455343:0;nvim test.cpp
+: 1772455365:0;g++ test.cpp -std=c++23 -O3
+: 1772455368:0;./a.out
+: 1772455376:0;nvim test.cpp
+: 1772455384:0;g++ test.cpp -std=c++23 -O3
+: 1772455386:0;./a.out
+: 1772455436:0;nvim test.cpp
+: 1772455739:0;g++ test.cpp -std=c++23 -O3
+: 1772455742:0;./a.out
+: 1772455927:0;nvim test.cpp
+: 1772455938:0;g++ test.cpp -std=c++23 -O3
+: 1772455940:0;./a.out
+: 1772456302:0;g++ test.cpp -std=c++23 -O3
+: 1772456306:0;nvim test.cpp
+: 1772486953:0;g++ test.cpp -std=c++23 -O3
+: 1772486957:0;./a.out
+: 1772487336:0;nvim test.cpp
+: 1772487360:0;g++ test.cpp -std=c++23 -O3
+: 1772487362:0;./a.out
+: 1772487418:0;nvim test.cpp
+: 1772487442:0;g++ test.cpp -std=c++23 -O3
+: 1772487451:0;./a.out
+: 1772487475:0;nvim test.cpp
+: 1772487490:0;g++ test.cpp -std=c++23 -O3
+: 1772487492:0;./a.out
+: 1772489945:0;nvim test.cpp
+: 1772490368:0;g++ test.cpp -std=c++23 -O3
+: 1772490370:0;./a.out
+: 1772490658:0;g++ test.cpp -std=c++23 
+: 1772490660:0;./a.out
+: 1772492323:0;nvim test.cpp
+: 1772493898:0;g++ test.cpp -std=c++23 
+: 1772493900:0;./a.out
+: 1772494035:0;nvim test.cpp
+: 1772494049:0;g++ test.cpp -std=c++23 
+: 1772494051:0;./a.out
+: 1772494769:0;btop --force-utf 
+: 1772495348:0;shutdown --now
+: 1772495355:0;shutdown --help
+: 1772495385:0;systemctl poweroff
+: 1772598160:0;cd Repos/Rengine
+: 1772598160:0;ls
+: 1772598162:0;nvim .
+: 1772764718:0;cd Repos/Rengine
+: 1772764720:0;nvim .
+: 1772808498:0;reboot
+: 1772988306:0;export USER_GID=`id -g`; sudo --preserve-env=USER_GID sh -c 'echo "KERNEL==\"hidraw*\", SUBSYSTEM==\"hidraw\", ATTRS{serial}==\"*vial:f64c2b3c*\", MODE=\"0660\", GROUP=\"$USER_GID\", TAG+=\"uaccess\", TAG+=\"udev-acl\"" > /etc/udev/rules.d/59-vial.rules && udevadm control --reload && udevadm trigger'
+: 1772988333:0;nvim /etc/udev/rules.d/59-vial.rules
+: 1772991127:0;reboot
+: 1773512496:0;ls
+: 1773512766:0;cd Repos/Rengine
+: 1773512777:0;ls
+: 1773512795:0;cd Binaries
+: 1773512798:0;ls
+: 1773512807:0;editor
+: 1773512842:0;cd ..
+: 1773512871:0;nvim .
+: 1773559969:0;reboot
+: 1774670603:0;lazygit
+: 1774670630:0;cd Repos/Tez
+: 1774670636:0;lazygit
+: 1774670710:0;cd Repos/Tez
+: 1774670713:0;nvim .
+: 1774671450:0;lazygit
+: 1774671473:0;cd ~/.config/kitty
+: 1774671474:0;ls
+: 1774671479:0;nvim .
+: 1774671548:0;btop --force-utf 
+: 1774672064:0;waypap er
+: 1774672068:0;waypaer
+: 1774672071:0;waypaper
+: 1774672307:0;cd .config/hypr
+: 1774672308:0;nvim .
+: 1774672383:0;cd .config/hypr
+: 1774672384:0;nvim .
+: 1774835119:0;systemctl status swww
+: 1774835122:0;systemctl status awww
+: 1774835159:0;pacman --helpp
+: 1774835161:0;pacman --help
+: 1774835170:0;pacman -R waypaper
+: 1774835177:0;sudo pacman -R waypaper
+: 1774835189:0;yay -S waypaper-git
+: 1774835225:0;waypaper
+: 1774835541:0;cd .config/hypr
+: 1774835541:0;ls
+: 1774835544:0;nvim .
+: 1774835695:0;cd ./hyDe
+: 1774835698:0;cd ./hyDE
+: 1774835720:0;cd ~/HyDE
+: 1774835721:0;ls
+: 1774835728:0;cd Scripts
+: 1774835729:0;ls
+: 1774835740:0;nvim .
+: 1774835770:0;cd ../Source
+: 1774835771:0;ls
+: 1774835775:0;cd assets
+: 1774835775:0;ls
+: 1774835807:0;cd ..
+: 1774835811:0;ls
+: 1774835821:0;cd ..
+: 1774835821:0;ls
+: 1774835831:0;cd .config/hyde
+: 1774835832:0;ls
+: 1774835835:0;cd themes
+: 1774835835:0;ls
+: 1774835845:0;cd Graphite\ Mono
+: 1774835846:0;ls
+: 1774835855:0;nvim .
+: 1774835990:0;cd ../..
+: 1774835991:0;ls
+: 1774835996:0;nvim .
+: 1774836034:0;:q
+: 1774836048:0;cd ~/.config/hypr
+: 1774836049:0;nvim .
+: 1774836086:0;reboot
+: 1774836169:0;systemctl status waypaper
+: 1774836175:0;reboot
+: 1775312295:0;cd ~/.config/waybar
+: 1775312296:0;ls
+: 1775312301:0;nvim .
+: 1775312336:0;cd ~/.local/share/waybar/
+: 1775312338:0;nvim .
+: 1775312360:0;cava
+: 1775312376:0;sudo pacman -S cava
+: 1775312630:0;cava
+: 1775312768:0;cd .config/cava
+: 1775312768:0;;s
+: 1775312770:0;ls
+: 1775312774:0;nvim .
+: 1775313026:0;quit
+: 1775313029:0;exexit
+: 1775313032:0;exit
+: 1775313382:0;cd Repos/Tez
+: 1775313391:0;nvim
+: 1775313417:0;nvim .
+: 1775469100:0;cd Repos/Tez
+: 1775469108:0;nv
+: 1775469117:0;nvim .
+: 1775480972:0;reboot
+: 1775483234:0;btop --force-utf 
+: 1775483287:0;cd Repos/Tez
+: 1775483291:0;lazygit
+: 1775483301:0;cd Repos/Tez
+: 1775483304:0;nvim .
+: 1775498413:0;reboot
+: 1775530188:0;cd Repos/Tez
+: 1775530190:0;nvim .
+: 1775532747:0;cd Repos/Tez
+: 1775532749:0;lazygit
+: 1775556831:0;btop --force-utf 
+: 1775579266:0;reboot
+: 1775619040:0;btop --force-utf 
+: 1775619327:0;cd .config/cava
+: 1775619329:0;nvim .
+: 1775619354:0;cd .local/share/waybar/
+: 1775619354:0;ls
+: 1775619362:0;cd ~/.local/share/waybar/
+: 1775619364:0;nvim .
+: 1775619725:0;hyde-shell cava.py waybar --json
+: 1775619774:0;fzf
+: 1775619816:0;cd .local/lib/hyde/
+: 1775619817:0;ls
+: 1775619822:0;nvim cava.py
+: 1775620020:0;fzf
+: 1775620031:0;cd ~
+: 1775620033:0;fzf
+: 1775620049:0;nvim cava.py
+: 1775620052:0;ls
+: 1775620073:0;cd HyDE/Configs/.local/lib/hyde/
+: 1775620074:0;nvim cava.py
+: 1775620194:0;cd ..
+: 1775620199:0;cd ~
+: 1775620202:0;cd .local/lib/hyde/
+: 1775620204:0;nvim cava.py
+: 1775631008:0;cd Repos/Tez
+: 1775631010:0;nvim .
+: 1775670984:0;cmake -S . -B Build/ --preset linux-x64-llvm-debug
+: 1775670994:0;nvim .
+: 1775671017:0;cmake -S . -B Build/ --preset linux-x64-llvm-debug
+: 1775671037:0;nvim .
+: 1775671077:0;cmake -S . -B Build/ --preset linux-x64-llvm-debug
+: 1775671092:0;cmake -clear
+: 1775671097:0;cmake --help
+: 1775671184:0;nautilus .
+: 1775671226:0;cmake -S . -B Build/ --preset linux-x64-llvm-debug
+: 1775671245:0;nvim .
+: 1775798972:0;;s
+: 1775798973:0;ls
+: 1775798975:0;nvim .
+: 1775802537:0;ls
+: 1775802555:0;nvim
+: 1775897998:0;btop --force-utf 
+: 1775898016:0;cd Repos/Tez
+: 1775898023:0;nvim
+: 1775898042:0;nvim .
+: 1775925765:0;reboot
+: 1776087338:0;btop --force-utf 
+: 1776200425:0;curl -fsSL https://ollama.com/install.sh | sh
+: 1776200629:0;ollama
+: 1776200717:0;ollama run sorc/qwen3.5-claude-4.6-opus
+: 1776201098:0;btop --force-utf 
+: 1776201362:0;ollama
+: 1776201414:0;ollama help
+: 1776201420:0;ollama stop
+: 1776201432:0;ollama stop sorc/
+: 1776201459:0;ollama stop sorc/qwen3.5-claude-4.6-opus
+: 1776253210:0;cd Repos/Tez
+: 1776263903:0;ls
+: 1776263905:0;cd
+: 1776263906:0;ls
+: 1776266247:0;nvim .
+: 1776266252:0;cd Repos/Tez
+: 1776266254:0;nvim .
+: 1776266305:0;btop --force-utf 
+: 1776266400:0;cd Repos/Tez
+: 1776266402:0;lazygit
+: 1776268731:0;fzf
+: 1776268789:0;cd /
+: 1776268794:0;fzf
+: 1776268847:0;ls
+: 1776268873:0;nvim run/user/1000/hyde/cava.manager.conf
+: 1776268956:0;cd run/user/1000/hyde/
+: 1776268957:0;ls
+: 1776268980:0;cd ~/.local/
+: 1776268980:0;ls
+: 1776268984:0;cd shar e
+: 1776268987:0;cd share
+: 1776268988:0;ls
+: 1776268994:0;cd hyde
+: 1776268994:0;ls
+: 1776269005:0;fzf
+: 1776269017:0;cd ~/hyde
+: 1776269034:0;cd ~/.config/hyde/
+: 1776269035:0;ls
+: 1776269048:0;cd ~/HyDE
+: 1776269050:0;ls
+: 1776269057:0;nautilus .
+: 1776269260:0;cd ~/.config/hyde/
+: 1776269262:0;nvim .
+: 1776269338:0;cd /run/user/1000/hyde/
+: 1776269340:0;ls
+: 1776269347:0;nvim cava.manager.conf
+: 1776269372:0;ls
+: 1776269382:0;cat update_info
+: 1776269410:0;cd ~/.config/hyde/
+: 1776269414:0;nvim .
+: 1776269662:0;cd ~
+: 1776269675:0;ollama run sorc/qwen3.5-claude-4.6-opus
+: 1776460562:0;cd Repos/Tez
+: 1776460564:0;ls
+: 1776921981:0;cd Repos/Rengine
+: 1776921982:0;ls
+: 1776921987:0;nvim .
+: 1776924821:0;cd Repos/Rengine
+: 1776924837:0;cmake -S . -B Build/ -j 30
+: 1776924842:0;cmake -S . -B Build/ -j30
+: 1776924846:0;cmake -S . -B Build/ 
+: 1776924894:0;sourcegit .
+: 1776924989:0;cmake -S . -B Build/ 
+: 1776925103:0;rm -rf Build/*
+: 1776928878:0;ls Build/
+: 1776928883:0;cmake -S . -B Build/ 
+: 1776931132:0;git checkout dev
+: 1776931136:0;git checkout develop
+: 1776931145:0;git branch
+: 1776931154:0;git checkout migration
+: 1776931179:0;git status
+: 1776931193:0;lazygit
+: 1776931352:0;ls
+: 1776931362:0;rm -rf Build/*
+: 1776931374:0;ls -la Build/
+: 1776931382:0;cmake -S . -B Build/ 
+: 1776931396:0;sourcegit .
+: 1776931428:0;cd External/
+: 1776931429:0;ls
+: 1776931432:0;cd SFML
+: 1776931432:0;ls
+: 1776931436:0;SFML ls
+: 1776931446:0;cd ..
+: 1776931451:0;ls sfeMovie/
+: 1776931458:0;cd ..
+: 1776931466:0;git submodule init --recursive
+: 1776931482:0;git submodule sync --recursive
+: 1776931495:0;cat .gitmodules
+: 1776931509:0;sourcegit .
+: 1776931585:0;ls External/
+: 1776931588:0;ls External/SFML/
+: 1776931592:0;cmake -S . -B Build/ 
+: 1776931599:0;ls Build/
+: 1776931604:0;nvim .
+: 1776931942:0;ollama run sorc/qwen3.5-claude-4.6-opus
+: 1776954279:0;cd Repos/Rengine
+: 1776954281:0;laz
+: 1776954284:0;lazygit
+: 1776954477:0;btop --force-utf 
+: 1776954512:0;cd Repos/Rengine
+: 1776954514:0;nvim .
+: 1776954524:0;cd Repos/Rengine
+: 1776954527:0;ls -la
+: 1776954531:0;fzf
+: 1776954552:0;cd ~
+: 1776954554:0;fzf
+: 1776954569:0;ollama run sorc/qwen3.5-claude-4.6-opus
+: 1776954854:0;ls
+: 1776954856:0;cd Playground/
+: 1776954857:0;ls
+: 1776954893:0;rm -rf *
+: 1776954901:0;nvim .
+: 1776955055:0;ollama stop sorc/qwen3.5-claude-4.6-opus
+: 1776955089:0;ollama run deepseek-coder
+: 1776955228:0;ollama stop deepseek-coder
+: 1776955337:0;ollama run deepseek-coder:33b
+: 1776969133:0;g++ main.cpp 
+: 1776969136:0;ls
+: 1776969140:0;./a.out
+: 1776995992:0;cd Repos/Rengine
+: 1776995997:0;lazygit
+: 1776996021:0;cd Repos/Rengine
+: 1776996026:0;cmake -S . -B Build/ 
+: 1776996039:0;cmake --build Build/
+: 1776996049:0;cmake --build Build/ -j30
+: 1776996094:0;cd Repos/Rengine
+: 1776996097:0;nvim .
+: 1776996930:0;cd Binaries
+: 1776996935:0;./editor
+: 1776998171:0;cmake --build Build/ -j30
+: 1776998178:0;cd ..
+: 1776998180:0;cmake --build Build/ -j30
+: 1776998270:0;ls Binaries/
+: 1777113004:0;btop --force-utf 
+: 1777113041:0;la
+: 1777113048:0;lazygit
+: 1777113089:0;cd Repos/Rengine
+: 1777113108:0;ls
+: 1777113117:0;cmake --build Build/ -j30
+: 1777113140:0;n
+: 1777113148:0;nvim .
+: 1777122079:0;waydroid
+: 1777122110:0;waydroid help
+: 1777122121:0;waydroid init
+: 1777122127:0;sudo waydroid init
+: 1777261297:0;btop --force-utf 
+: 1777261306:0;cd Repos/Rengine
+: 1777261309:0;lazygit
+: 1777261327:0;cd Repos/Rengine
+: 1777261329:0;nvim .
+: 1777349906:0;yay -S discord
+: 1777349927:0;discord
+: 1777350259:0;waydroid stop
+: 1777352030:0;cd Repos/Rengine
+: 1777352032:0;nvim .
+: 1777352046:0;cd Repos/Rengine
+: 1777352051:0;lazygit
+: 1777352054:0;cd Repos/Rengine
+: 1777352059:0;cd Binaries
+: 1777352062:0;./editor
+: 1777360166:0;reboot
+: 1777360241:0;cd Repos/Rengine
+: 1777360243:0;nvim .
+: 1777360298:0;cd Repos/Rengine
+: 1777360301:0;lazygit
+: 1777360307:0;cd Repos/Rengine
+: 1777360310:0;cd Binaries
+: 1777360312:0;editor/
+: 1777360316:0;/editor
+: 1777360321:0;./editor
+: 1777368105:0;cd Repos/Rengine
+: 1777368107:0;nvim .
+: 1777370827:0;cd Repos/Rengine
+: 1777370829:0;lazygit
+: 1777370835:0;cd Repos/Rengine
+: 1777370838:0;cd Binaries
+: 1777370840:0;./editor
+: 1777371562:0;ollama run deepseek-coder:33b
+: 1777372453:0;btop --force-utf 
+: 1777372761:0;ollama stop deepseek-coder:33b
+: 1777373208:0;ollama
+: 1777373221:0;ollama help
+: 1777373238:0;ollama list
+: 1777373264:0;ollama rm deepseek-coder:33b
+: 1777373273:0;ollama rm deepseek-coder:latest
+: 1777373341:0;ollama run qwen2.5-coder:32b
+: 1777374322:0;ollama ps
+: 1777377072:0;ollama stop qwen2.5-coder:32b
+: 1777377081:0;ollama rm qwen2.5-coder:32b
+: 1777378630:0;ollama list
+: 1777378639:0;ollama run sorc/qwen3.5-claude-4.6-opus
+: 1777378746:0;ollama ps
+: 1777378886:0;ollama stop sorc/qwen3.5-claude-4.6-opus
+: 1777380317:0;ollama run sorc/qwen3.5-claude-4.6-opus
+: 1777607287:0;cd Repos/Rengine
+: 1777607290:0;nvim .
+: 1777619727:0;hyprctl dispatch exit
+: 1777619750:0;reboot
+: 1777620179:0;cd Repos/Rengine
+: 1777620181:0;nvim .
+: 1777668315:0;cd Repos/Rengine
+: 1777668316:0;nvim .
+: 1777668345:0;cd Repos/Rengine
+: 1777668347:0;laz
+: 1777668351:0;lazygit
+: 1777668355:0;cd Repos/Rengine
+: 1777668366:0;cd Binaries
+: 1777668369:0;./editor
+: 1777701340:0;cd Repos/Rengine
+: 1777701341:0;nvim .
+: 1777701352:0;btop --force-utf 
+: 1777701436:0;cd Repos/Rengine
+: 1777701440:0;nvim .
+: 1777787765:0;btop --force-utf 
+: 1777787786:0;ls
+: 1777787788:0;cd
+: 1777787789:0;give
+: 1777787793:0;nvim .
+: 1777787818:0;cd Repos/Rengine
+: 1777787821:0;nvim .
+: 1777868171:0;cd Repos/Rengine
+: 1777868173:0;nvim .
+: 1777907210:0;ollama list
+: 1777907216:0;ollama run sorc/qwen3.5-claude-4.6-opus
+: 1777907241:0;btop --force-utf 
+: 1777919123:0;reboot
+: 1777919225:0;\
+\
+
+: 1777919293:0;cd Repos/Rengine
+: 1777919295:0;lazygit
+: 1777919299:0;cd Repos/Rengine
+: 1777919304:0;cd Binaries
+: 1777919306:0;./editor
+: 1777919320:0;cd Repos/Rengine
+: 1777919322:0;nvim .
+: 1778176919:0;cd Repos/Rengine
+: 1778176923:0;nvim .
+: 1778176949:0;cd Repos/Rengine && lazygit
+: 1778176956:0;cd Repos/Rengine
+: 1778176958:0;cd Binaries
+: 1778176962:0;editor/
+: 1778176966:0;./editor
+: 1778392839:0;btop --force-utf 
+: 1778392846:0;reboot
+: 1778392935:0;cd Repos/Rengine
+: 1778392937:0;nvim .
+: 1778393299:0;cd Repos/Rengine
+: 1778393301:0;lazygit
+: 1778393304:0;cd Repos/Rengine
+: 1778393309:0;cd Bin
+: 1778393312:0;cd Binaries
+: 1778393315:0;./editor
+: 1778393460:0;cd ..
+: 1778393476:0;cmake --build Build/ -j30
+: 1778393539:0;cmake --build Build/ -j30 -DREN_ENABLE_STD_FLOAT
+: 1778393556:0;cmake -S . -B Build/ -DREN_ENABLE_STD_FLOAT
+: 1778393572:0;cmake -S . -B Build/ -DREN_ENABLE_STD_FLOAT=1
+: 1778478956:0;cd Repos/Rengine
+: 1778478957:0;nvim .
+: 1778494037:0;cd Repos/Rengine
+: 1778494039:0;lazygit
+: 1778494042:0;cd Repos/Rengine
+: 1778494045:0;cd Binaries
+: 1778494047:0;./editor
+: 1778532849:0;ls
+: 1778532853:0;q
+: 1778857272:0;sudo pacman -S audacity
+: 1778857399:0;reboot
+: 1778857809:0;.config/hypr/
+: 1778858247:0;nvim .
+: 1778858411:0;cd ~/.local/share/hypr/
+: 1778858415:0;nvim .
+: 1778858445:0;waybar
+: 1778858456:0;logout
+: 1778858464:0;hyprctl dispatch exit
+: 1778858488:0;waybar&
+: 1778858519:0;reboot
+: 1778859426:0;shutdown
+: 1778902583:0;pavucontrol
+: 1778902761:0;systemctl --user stop pipewire wireplumber\
+
+: 1778902812:0;rm -rf ~/.local/state/wireplumber/\
+
+: 1778902818:0;systemctl --user start pipewire wireplumber\
+
+: 1778902958:0;sudo pacman -Syu alsa-card-profiles
+: 1778903069:0;reboot
+: 1778903366:0;wpctl status
+: 1778929967:0;cd Repos/Rengine
+: 1778929969:0;nvim .
+: 1778930127:0;cd Repos/Rengine
+: 1778930129:0;lazygit
+: 1778930132:0;cd Repos/Rengine
+: 1778930135:0;cd Binaries
+: 1778930137:0;./editor
+: 1779478193:0;cd .config/
+: 1779478194:0;ls
+: 1779478203:0;cd ..
+: 1779478204:0;ls
+: 1779478207:0;ls -la
+: 1779478218:0;cat .bash_profile
+: 1779478227:0;whoami
+: 1779478239:0;cat .zshrc
+: 1779478269:0;cat .bashrc
+: 1779478278:0;ls
+: 1779478281:0;a
+: 1779478327:0;nvim .zshrc
+: 1779478356:0;:q
+: 1779478359:0;quit
+: 1779478361:0;exit
+: 1779478370:0;oh-my-posh
+: 1779478397:0;nvim .zshrc
+: 1779478618:0;cd $ZSH/
+: 1779478622:0;ls
+: 1779478630:0;cd themes
+: 1779478631:0;ls
+: 1779478665:0;cd ..
+: 1779478666:0;ls
+: 1779478671:0;nvim .
+: 1779478696:0;cd ..
+: 1779478703:0;nvim .zshrc
+: 1779478768:0;ls
+: 1779478769:0;cd ..
+: 1779478774:0;cd home
+: 1779478775:0;;s
+: 1779478781:0;cd himan
+: 1779478782:0;l
+: 1779478898:0;cd Repos/Rengine
+: 1779478901:0;nvim .
+: 1779574603:0;cd Repos/Rengine
+: 1779574606:0;lazygit
+: 1779574612:0;cd Repos/Rengine
+: 1779574614:0;nvim .
+: 1779574629:0;ls
+: 1779574634:0;cd External
+: 1779574635:0;ls
+: 1779574660:0;nvim .
+: 1779574665:0;cd ../../
+: 1779574670:0;cd Rening
+: 1779574676:0;cd Rengine
+: 1779574680:0;nvim ,
+: 1779574684:0;nvim .
+: 1779614737:0;cd .icons
+: 1779614739:0;ls
+: 1779614742:0;cd default
+: 1779614743:0;ls
+: 1779614750:0;cat index.theme
+: 1779980654:0;cd Repos/Rengine
+: 1779980655:0;ls
+: 1779980658:0;nvim .
+: 1780922507:0;ls
+: 1780922514:0;cd Repos
+: 1780922515:0;ls
+: 1780922714:0;git clone git@github.com:Panaptis/VehicleSimulationEngine.git vse/
+: 1780922958:0;~/.ssh/
+: 1780922959:0;ls
+: 1780922962:0;rm *
+: 1780922973:0;rm -rf *
+: 1780922977:0;ls
+: 1780922978:0;cd ..
+: 1780923056:0;ssh-keygen -t ed25519 -C "himan2104@outlook.com"
+: 1780923257:0;$ eval "$(ssh-agent -s)"
+: 1780923262:0;eval "$(ssh-agent -s)"
+: 1780923318:0;ls .ssh/
+: 1780923324:0;cd agent
+: 1780923346:0;ls -la
+: 1780923351:0;cd .sh
+: 1780923352:0;cd .ssh
+: 1780923355:0;ls -la
+: 1780923358:0;cd agent
+: 1780923359:0;ls
+: 1780923361:0;cd ..
+: 1780923368:0;ls
+: 1780923391:0;mv gitrcssh .ssh/
+: 1780923403:0;mv gitrcssh.pub .ssh/
+: 1780923404:0;ls
+: 1780923407:0;cd .ssh
+: 1780923408:0;ls
+: 1780923419:0;cd ..
+: 1780923419:0;ls
+: 1780923424:0;ls -la
+: 1780923460:0;ssh-add ~/.ssh/gitrcssh
+: 1780923514:0;cat .ssh/gitrcssh.pub
+: 1780923586:0;cd Repos
+: 1780923589:0;git clone git@github.com:Panaptis/VehicleSimulationEngine.git vse/
+: 1780923658:0;cd ~/.ssh/
+: 1780923659:0;ls
+: 1780923686:0;exit
+: 1780923690:0;cd Repos
+: 1780923692:0;git clone git@github.com:Panaptis/VehicleSimulationEngine.git vse/
+: 1780923714:0;cd ~/.ssh/
+: 1780923716:0;nvim config
+: 1780923756:0;nvim ~/.zshrc
+: 1780923787:0;reboot
+: 1780923846:0;cd Repos
+: 1780923848:0;git clone git@github.com:Panaptis/VehicleSimulationEngine.git vse/
+: 1780923920:0;ssh -T git@github.com
+: 1780923935:0;eval "$(ssh-agent -s)"
+: 1780923946:0;ssh -T git@github.com
+: 1780923966:0;cat .ssh/gitrcssh.pub
+: 1780923973:0;cat ~/.ssh/gitrcssh.pub
+: 1780923988:0;ssh -T git@github.com
+: 1780924020:0;ssh-add ~/.ssh/gitrcssh
+: 1780924027:0;eval "$(ssh-agent -s)"
+: 1780924030:0;ssh -T git@github.com
+: 1780924041:0;ssh
+: 1780924060:0;ssh -T git@github.com
+: 1780924196:0;cd ~/.ssh/
+: 1780924200:0;rm -rf *
+: 1780924202:0;ls
+: 1780924204:0;cd ..
+: 1780924212:0;ssh-keygen -t ed25519 -C "himan2104@outlook.com"
+: 1780924236:0;ls
+: 1780924261:0;cat ~/.ssh/id_ed25519.pub
+: 1780924285:0;eval "$(ssh-agent -s)"
+: 1780924296:0;ssh-add ~/.ssh/id_ed25519
+: 1780924324:0;cd ~/.ssh/
+: 1780924326:0;ls 
+: 1780924331:0;cd agent
+: 1780924331:0;ls
+: 1780924333:0;cd ..
+: 1780924340:0;nvim config
+: 1780924357:0;reboot
+: 1780924402:0;cd Repos
+: 1780924404:0;git clone git@github.com:Panaptis/VehicleSimulationEngine.git vse/
+: 1780924432:0;ls
+: 1780924435:0;cd vse
+: 1780924442:0;git branch
+: 1780924447:0;git fetch
+: 1780924459:0;git branch
+: 1780924466:0;git remote brach
+: 1780924470:0;git remote branch
+: 1780924498:0;git checkout
+: 1780924525:0;git branch feature_core
+: 1780924530:0;git branch
+: 1780924536:0;git checkout feature_core
+: 1780924540:0;nvim .
+: 1780924648:0;cd Repos
+: 1780924656:0;cmake -B build/
+: 1780924661:0;cd vse
+: 1780924662:0;cmake -B build/
+: 1780924813:0;ls build'
+: 1780924814:0;ls build
+: 1780924824:0;cat compile_commands.json
+: 1780924832:0;cat build/compile_commands.json
+: 1780924843:0;nvim .
+: 1780934689:0;nvim
+: 1780934725:0;cd .config/nvim
+: 1780934726:0;nvim .
+: 1780935185:0;cmake -B build/
+: 1780935200:0;cmake --build build/ -j 30
+: 1780935233:0;nvim .
+: 1780935261:0;cmake --build build/ -j 30
+: 1780935264:0;nvim .
+: 1780935276:0;cmake --build build/ -j 30
+: 1780935918:0;nvim .clangd
+: 1780935937:0;cmake -B build/
+: 1780935940:0;cmake --build build/ -j 30
+: 1780935947:0;nvim .
+: 1781192242:0;cd Repos
+: 1781192248:0;cd vse
+: 1781192255:0;nvim .
+: 1781192708:0;cd Repos/Rengine
+: 1781192710:0;nvim .
+: 1781198340:0;reboot
+: 1781278926:0;cd Repos/vse
+: 1781278943:0;nvim .
+: 1781298454:0;cd Repos/vse
+: 1781298457:0;nvim .
+: 1781298486:0;btop --force-utf 
+: 1781298493:0;cd Repos/vse
+: 1781298497:0;lazygit
+: 1781299287:0;ollama
+: 1781302870:0;ollama stop sorc/qwen3.5-claude-4.6-opus
+: 1781323279:0;reboot
+: 1781335558:0;google-chrome-canary
+: 1781335586:0;yay -S google-chrome-canary
+: 1781521193:0;	cd Repos/vse/
+: 1781521197:0;nvim .
+: 1781526570:0;cd Repos/Rengine
+: 1781526576:0;nvim .
+: 1781528151:0;lazygit
+: 1781528191:0;nvim .
+: 1781528756:0;c++ --version
+: 1781528856:0;cmake --build build/ -j 30
+: 1781528868:0;cmake -B build/
+: 1781528874:0;nvim .
+: 1781529062:0;btop --force-utf 
+: 1781529103:0;nvim .
+: 1781529549:0;lazygit
+: 1781529569:0;nvim .
+: 1781529965:0;cat build/compile_commands.json
+: 1781529976:0;cmake -B build/
+: 1781529978:0;cat build/compile_commands.json
+: 1781529990:0;nvim .
+: 1781530787:0;reboot
+: 1781544495:0;cd Repos/Tez
+: 1781544498:0;nvim .
+: 1781676435:0;yay -R google-chrome-canary
+: 1781676445:0;yay -Syu google-chrome-canary
+: 1781763956:0;cd Repos/Tez
+: 1781763958:0;nvim .
+: 1781768138:0;hyprctl dispatch exit
+: 1781768206:0;reboot
+: 1781768674:0;cd Repos/Tez
+: 1781768676:0;nvim .
+: 1781770023:0;cd Repos/Rengine
+: 1781770025:0;nvim .
+: 1781770243:0;cd Repos/vse
+: 1781770246:0;nvim .
+: 1781770673:0;btop --force-utf 
+: 1781771144:0;cd Repos/vse
+: 1781771146:0;lazygit
+: 1781771156:0;cd Repos/Tez
+: 1781771160:0;cmake -B build/
+: 1781771169:0;cmake --build build/ -j 30
+: 1781771333:0;ls
+: 1781771343:0;rmdir build/
+: 1781771350:0;rmdir -f build/
+: 1781771355:0;rmdir -r build/
+: 1781771360:0;rmdir --help
+: 1781771385:0;nautilus .
+: 1781771399:0;ls
+: 1781771405:0;cmake --build Build/ -j 30
+: 1781771430:0;cmake -B Build/
+: 1781771446:0;rm -rf Build/*
+: 1781771453:0;cmake -B Build/
+: 1781771457:0;cmake --build Build/ -j 30
+: 1781777529:0;cd ~/.config/nvim
+: 1781777531:0;nvim .
+: 1781777822:0;nvim
+: 1781792938:0;cd Repos
+: 1781792957:0;git clone https://github.com/g-truc/glm.git glm/
+: 1781792967:0;cd glm
+: 1781792970:0;nvim .
+: 1781794933:0;cmake -B Build/
+: 1781794939:0;cmake --build Build/ -j 30
+: 1781794951:0;ls Build/
+: 1781794972:0;cmake -B Build/ -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+: 1781794976:0;ls Build/
+: 1781794999:0;ls
+: 1781795008:0;nano .clangd
+: 1781795018:0;nautilus .
+: 1781795047:0;cat .clangd
+: 1781795055:0;nvim .
+: 1781796721:0;ollama run qwen3.6:35b
+: 1781797432:0;ollama stop qwen3.6:35b
+: 1781797448:0;ollama remove qwen3.5:35b
+: 1781797453:0;ollama help
+: 1781797468:0;ollama rm qwen3.5:35b
+: 1781797473:0;ollama rm qwen3.6:35b
+: 1781797487:0;ollama run qwen3.6:27b
+: 1781797815:0;npm i -g cline
+: 1781797878:0;sudo npm i -g cline
+: 1781799116:0;reboot
+: 1781813017:0;google-chrome-canary
+: 1781813307:0;cd Repos/Tez
+: 1781813310:0;nvim .
+: 1781903924:0;cd Repos/Tez
+: 1781903926:0;lazygit
+: 1781903933:0;cd Repos/Tez
+: 1781905166:0;cmake -B Build/ 
+: 1781905174:0;cmake --build Build/ -j 30
+: 1781905186:0;cd Repos/Tez
+: 1781905188:0;nvim .
+: 1781934833:0;cd Repos/Tez
+: 1781934835:0;nvim .
+: 1781939934:0;cd Repos/Rengine
+: 1781939936:0;nvim .
+: 1781961530:0;cd Repos/Tez
+: 1781961531:0;ls
+: 1781961646:0;git submodule add https://github.com/g-truc/glm.git External/glm/
+: 1781961664:0;ls External/glm/
+: 1781961808:0;cmake -B Build/ 
+: 1781961819:0;cmake --build Build/ -j 30
+: 1781961839:0;nvim .
+: 1781966682:0;reboot
+: 1781989356:0;cd Repos/Tez
+: 1781989368:0;lazygit
+: 1781989383:0;cd Repo
+: 1781989386:0;cd Repos/Tez
+: 1781989390:0;cmake -B Build/ 
+: 1781989394:0;cmake --build Build/ -j 30
+: 1781989401:0;cd Repos/Tez
+: 1781989402:0;nvim .
+: 1782025808:0;cd Repos/Tez
+: 1782025809:0;nvim .
+: 1782025847:0;cd Repos/Tez
+: 1782025849:0;lazygit
+: 1782025853:0;cd Repos/Tez
+: 1782025855:0;cmake --build Build/ -j 30
+: 1782048982:0;reboot
+: 1782102521:0;cd Repos/Tez
+: 1782102558:0;lazygit
+: 1782102561:0;cd Repos/Tez
+: 1782102563:0;cmake --build Build/ -j 30
+: 1782102581:0;nvim .
+: 1782102841:0;cmake --build Build/ -j 30
+: 1782133183:0;reboot
+: 1782143656:0;cd Repos/Tez
+: 1782143658:0;nvim .
+: 1782143716:0;cd Repos/Tez
+: 1782143717:0;lazygit
+: 1782143720:0;cd Repos/Tez
+: 1782143723:0;cmake --build Build/ -j 30
+: 1782152623:0;reboot
+: 1782280771:0;.config/waybar
+: 1782280773:0;nvim .
+: 1782280914:0;cd .local/
+: 1782280916:0;ls
+: 1782280922:0;cd share
+: 1782280923:0;ls
+: 1782280931:0;cd waybar
+: 1782280932:0;;s
+: 1782280934:0;ls
+: 1782280937:0;nvim .
+: 1782281304:0;cd ~
+: 1782281307:0;grep -rnw ~/.config/waybar -e "cava"
+: 1782281326:0;cd .local/share/waybar/
+: 1782281327:0;nvim .
+: 1782281423:0;cd ..
+: 1782281428:0;cd cava/
+: 1782281429:0;ls
+: 1782281432:0;nvim .
+: 1782281606:0;cd ../waybar/
+: 1782281607:0;nvim .
+: 1782281697:0;fzf
+: 1782281726:0;nvim /.config/hyde/wallbash/scripts/cava.sh
+: 1782281739:0;nvim .config/hyde/wallbash/scripts/cava.sh
+: 1782282093:0;chmod +x cava.sh
+: 1782282349:0;ls /usr/share/kbd/consolefonts/
+: 1782282408:0;nvim /etc/vconsole.conf
+: 1782282478:0;sudo nvim /etc/vconsole.conf
+: 1782282490:0;hyprctl dispatch exit
+: 1782282533:0;sudo nvim /etc/vconsole.conf
+: 1782282551:0;hyprctl dispatch exit
+: 1782282633:0;sudo nvim /etc/vconsole.conf
+: 1782282638:0;ls /usr/share/kbd/consolefonts/
+: 1782282665:0;reboot
+: 1782282743:0;ls /usr/share/kbd/consolefonts/
+: 1782282747:0;sudo nvim /etc/vconsole.conf
+: 1782282907:0;cd .config/waybar
+: 1782282909:0;nvim .
+: 1782282977:0;cd .local/share/waybar/
+: 1782282981:0;nvim .
+: 1782283122:0;chmod +x playerinfo.sh
+: 1782283255:0;cd ../cava/
+: 1782283257:0;nvim .
+: 1782285572:0;nvim /etc/ly/config.ini
+: 1782285844:0;sudo nvim /etc/ly/config.ini
+: 1782285915:0;hyprctl dispatch exit
+: 1782285992:0;ls /usr/share/kbd/consolefonts/
+: 1782286131:0;sudo nvim /etc/vconsole.conf
+: 1782286214:0;ls /usr/share/kbd/consolefonts/
+: 1782286327:0;sudo nvim /etc/ly/config.ini
+: 1782286419:0;reboot
+: 1782290591:0;cd Repos/Tez
+: 1782290593:0;nvim .
+: 1782299274:0;cd Repos/Tez
+: 1782299275:0;laz
+: 1782299278:0;lazygit
+: 1782299281:0;cd Repos/Tez
+: 1782299283:0;cmake --build Build/ -j 30
+: 1782311820:0;reboot
+: 1782374282:0;cd Repos/Tez
+: 1782374287:0;nvim .
+: 1782380251:0;pacman -Syu blender
+: 1782380261:0;sudo pacman -Syu blender
+: 1782401689:0;eboot
+: 1782401692:0;reboot
+: 1782475130:0;cd Repos/Tez
+: 1782475143:0;lazygit
+: 1782475146:0;cd Repos/Tez
+: 1782475148:0;cmake --build Build/ -j 30
+: 1782478125:0;nvim .
+: 1782478167:0;cd Repos/vse
+: 1782478168:0;nvim .
+: 1782478212:0;lazygit
+: 1782478355:0;ssh -T git@github.com
+: 1782480665:0;reboot
+: 1782488879:0;sudo pacman -S sbctl
+: 1782488907:0;sbctl status
+: 1782488933:0;reboot
+: 1782489136:0;sbctl status
+: 1782489161:0;sudo sbctl create-keys
+: 1782489185:0;sudo sbctl enroll-keys -m
+: 1782489198:0;sudo sbctl verify
+: 1782489276:0;sudo sbctl sign -s /boot/vmlinuz-linux
+: 1782489313:0;sudo sbctl sign -s /boot/EFI/systemd/systemd-bootx64.efi
+: 1782489328:0;sudo sbctl sign -s /boot/EFI/BOOT/BOOTX64.EFI
+: 1782489337:0;sudo sbctl verify
+: 1782489350:0;reboot
+: 1782489740:0;sudo sbctl verify
+: 1782489878:0;sudo sbctl enroll-keys -m
+: 1782489890:0;reboot
+: 1782490011:0;sudo sbctl enroll-keys -m
+: 1782490021:0;sudo sbctl verify
+: 1782490066:0;reboot
+: 1782490175:0;sbctl status
+: 1782490182:0;reboot
+: 1782560633:0;ssh -T git@github.com
+: 1782560659:0;.shh/
+: 1782560663:0;cd .ssh
+: 1782560664:0;ls
+: 1782560672:0;cat config
+: 1782560684:0;cat known_hosts
+: 1782652635:0;rm ~/.ssh/id_ed25519 ~/.ssh/id_ed25519.pub
+: 1782652652:0;ssh-keygen -t ed25519 -C "himan2104@outlook.com"
+: 1782652687:0;cat ~/.ssh/id_ed25519.pub | xclip
+: 1782652722:0;cat ~/.ssh/id_ed25519.pub
+: 1782652770:0;eval "$(ssh-agent -s)"
+: 1782652777:0;ssh-add ~/.ssh/id_ed25519
+: 1782652804:0;ssh -T git@github.com
+: 1782652831:0;cd Repos/vse
+: 1782652833:0;lazygit
+: 1782653059:0;cd Repos/vse
+: 1782653060:0;nvim .
+: 1782653119:0;cd Repos/vse
+: 1782653120:0;nvim .
+: 1782667497:0;git checkout dev
+: 1782667501:0;git pull
+: 1782667512:0;nvim .
+: 1782667530:0;ls
+: 1782975834:0;cd Repos/vse
+: 1782975836:0;nvim .
+: 1782975852:0;cd Repos/vse
+: 1782975854:0;lazygit
+: 1782975858:0;cd Repos/vse
+: 1782975862:0;cmake --build Build/ -j 30
+: 1782975869:0;cmake --build build/ -j 30
+: 1783160293:0;cd Repos/vse
+: 1783160299:0;ls
+: 1783160306:0;cd Repos/vse
+: 1783160308:0;nvim .
+: 1783160315:0;lazygit
+: 1783160448:0;git remote -v
+: 1783160693:0;nvim .
+: 1783161479:0;lazygit
+: 1783161674:0;cd Repos/Tezx
+: 1783161676:0;cd Repos/Tez
+: 1783161679:0;nvim .
+: 1783363163:0;cd Repos/Tez
+: 1783363166:0;nvim .
+: 1783406010:0;pacman -Qs vulkan
+: 1783406236:0;sudo pacman -Rns vulkan-nouveau lib32-vulkan-nouveau
+: 1783406294:0;sudo pacman -Rns vulkan-nouveau lib32-vulkan-nouveau && sudo pacman -S nvidia-utils lib32-nvidia-utils
+: 1783406349:0;sudo pacman -Rdd vulkan-nouveau lib32-vulkan-nouveau
+: 1783406357:0;sudo pacman -S nvidia-utils lib32-nvidia-utils\
+
+: 1783406394:0;rm -rf ~/.steam/steam/steamapps/shadercache && reboot
+: 1783407334:0;nvim .config/hypr/
+: 1783407495:0;hyprctl dispatch exit
+: 1783407513:0;nvim .config/hypr/
+: 1783407520:0;waybar
+: 1783407540:0;hyprctl dispatch exit
+: 1783407554:0;reboot
+: 1783408899:0;cd Repos
+: 1783408916:0;git clone https://github.com/SaschaWillems/Vulkan.git vksamp/
+: 1783409074:0;rm vksamp
+: 1783409077:0;ls
+: 1783409082:0;git clone https://github.com/SaschaWillems/Vulkan.git vksamp/
+: 1783409129:0;git clone https://github.com/Himan2104/Unchipped.git Unchipped/
+: 1783409171:0;reboot
+: 1783409244:0;cd Repos
+: 1783409248:0;git clone https://github.com/SaschaWillems/Vulkan.git vksamp/
+: 1783409296:0;git clone git@github.com:SaschaWillems/Vulkan.git vksamp/
+: 1783428728:0;cd vksamp/
+: 1783428730:0;ls
+: 1783428740:0;cmake -B build/
+: 1783428746:0;cmake --build build/ -j 30
+: 1783428775:0;ls
+: 1783428780:0;cd build
+: 1783428782:0;ls
+: 1783428784:0;cd bin
+: 1783428785:0;ls
+: 1783428820:0;computeraytracing
+: 1783428834:0;cd ..
+: 1783428835:0;ls
+: 1783428846:0;git submodule init --recursive
+: 1783428853:0;git submodule init -r
+: 1783428855:0;git submodule init
+: 1783428868:0;git submodule sync
+: 1783428872:0;git submodule sync --recursive
+: 1783428875:0;ls
+: 1783428878:0;cd ..
+: 1783428881:0;git submodule sync --recursive
+: 1783428883:0;ls
+: 1783428887:0;cd assets
+: 1783428887:0;ls
+: 1783428890:0;cd ..
+: 1783428899:0;git submodule update
+: 1783429074:0;cd build/bin
+: 1783429074:0;ls
+: 1783429078:0;computeraytracing
+: 1783429125:0;meshshader
+: 1783429155:0;raytracinggltf
+: 1783429196:0;geometryshader
+: 1783429221:0;occlusionquery
+: 1783429854:0;cd ..
+: 1783429863:0;rm -rf vksamp/
+: 1783429865:0;ls
+: 1783430149:0;cd Tez
+: 1783444627:0;cd ..
+: 1783444629:0;ls
+: 1783448919:0;cd Tez
+: 1783448922:0;ls
+: 1783449456:0;git submodule add https://github.com/libsdl-org/SDL External/SDL/
+: 1783449553:0;nvim .
+: 1783449598:0;git rm External/glfw
+: 1783449606:0;ls External
+: 1783449710:0;ca .gitmodules
+: 1783449715:0;cat .gitmodules
+: 1783449734:0;ls Application/
+: 1783449766:0;mkdir Scripts
+: 1783449768:0;ls
+: 1783526626:0;nvim .config/hypr/
+: 1783526799:0;cd Repos/Tez
+: 1783526801:0;nvim .
+: 1783575630:0;nvim .config/hypr/
+: 1783672119:0;reboort
+: 1783672122:0;reboot
+: 1783672168:0;nvim .config/hypr/
+: 1783672189:0;reboot
+: 1783672719:0;cd Repos/vse
+: 1783672724:0;lazy
+: 1783672742:0;cd Repos/vse
+: 1783672746:0;lazygit
+: 1783672867:0;nvim .
+: 1783691701:0;reboot
+: 1783723111:0;cd Repos/Tez
+: 1783723116:0;lazygit
+: 1783723122:0;cd Repos/Tez
+: 1783723124:0;nvim .]
+: 1783723202:0;reboot
+: 1783893195:0;cd Repos/Tez
+: 1783893202:0;lazygit
+: 1783893205:0;cd Repos/Tez
+: 1783893211:0;cmake --build Build/ -j 30
+: 1783893273:0;nvim .
+: 1783893284:0;cd Repos/Tez
+: 1783893286:0;nvim .
+: 1783927103:0;unity
+: 1783927250:0;yay -S unityhub
+: 1783963615:0;cd Repos/Tez
+: 1783963617:0;nvim .
+: 1783963629:0;cd Repos/Tez
+: 1783963724:0;git branch jolt
+: 1783963729:0;git checkout jolt
+: 1783963738:0;git status
+: 1783963755:0;git checkout dev
+: 1783963764:0;lazygit
+: 1784034477:0;cd Repos/Tez
+: 1784034481:0;lazygit
+: 1784034533:0;git submodule add git@github.com:jrouwe/JoltPhysics.git
+: 1784034570:0;lazygit
+: 1784034676:0;cd Repos/Tez
+: 1784034678:0;nvim .
+: 1784034750:0;cd Repos/Tez
+: 1784034752:0;cmake --build Build/ -j 30
+: 1784034790:0;git submodule init
+: 1784034796:0;git submodule sync --recursive
+: 1784034817:0;git submodule update
+: 1784034833:0;git submodule update --recursive
+: 1784034839:0;git submodule pull
+: 1784034850:0;git submodule update --recursive --init
+: 1784034852:0;ls
+: 1784034857:0;ls External/SDL/
+: 1784034865:0;cmake --build Build/ -j 30
+: 1784034882:0;nvim .
+: 1784037573:0;cd .config/nvim
+: 1784037575:0;nvim .
+: 1784037647:0;cd .config/nvim
+: 1784037649:0;nvim .
+: 1784099157:0;hyprctl dispatch exit
+: 1784099204:0;reboot
+: 1784180376:0;cd Repos/Tez
+: 1784180378:0;nvim .
+: 1784311222:0;cd Repos/Tez]
+: 1784311223:0;cd Repos/Tez
+: 1784311225:0;nvim .
+: 1784311244:0;cd Repos/Tez
+: 1784311251:0;lazygit
+: 1784311263:0;cd Repos/Tez
+: 1784311280:0;cmake --build Build/ -j 30
+: 1784376695:0;cd Repos/Tez
+: 1784376698:0;nvim .
+: 1785319091:0;cd Repos/Tez
+: 1785319096:0;cmake --build Build/ -j 30
+: 1785319107:0;cd Repos/Tez
+: 1785319110:0;lazygit
+: 1785319114:0;cd Repos/Tez
+: 1785319116:0;nvim .
+: 1785360528:0;cd Repos/Tez
+: 1785360532:0;lazygit
+: 1785360535:0;cd Repos/Tez
+: 1785360537:0;cmake --build Build/ -j 30
+: 1785360541:0;cd
+: 1785360544:0;cd Repos/Tez
+: 1785360547:0;nvim .
+: 1785366648:0;ls
+: 1785366656:0;cd Repos/Tez
+: 1785366678:0;cmake --build Build/ -j 30
+: 1785366934:0;clear
+: 1785366936:0;zsh
+: 1785367048:0;ls
+: 1785367166:0;cd Repos/Tez
+: 1785367210:0;zsh
+: 1785367392:0;ghostty +list-fonts
+: 1785367516:0;zsh
+: 1785496743:0;yay -S calcure
+: 1785497097:0;calcure
+: 1785592212:0;shutdowm
+: 1785793650:0;sudo pacman -S qbittorrent
+: 1785990863:0;cd Repos/Tez
+: 1785990865:0;lazygit
+: 1785990867:0;cd Repos/Tez
+: 1785990870:0;cmake --build Build/ -j 30
+: 1785991172:0;cd Repos/Tez
+: 1785991177:0;nvim .
+: 1786221771:0;reboot
+: 1786572904:0;shutdown
+: 1786572909:0;shutdown -c
+: 1786572918:0;shutdown -h
+: 1786572920:0;shutdown -c
+: 1786572923:0;shutdown --help
+: 1786572961:0;shutdown -P
+: 1786736180:0;hyprctl version
+: 1786736424:0;reboot
+: 1786987839:0;ls
+: 1786987845:0;cd Repos/Tez
+: 1786987851:0;lazygit
+: 1786987856:0;cd Repos/Tez
+: 1786987867:0;nvim .
+: 1786988490:0;cmake --build Build/ -j 30
+: 1787306443:0;btop --force-utf 
+: 1787306490:0;ollama run qwen3.6:27b
+: 1787306636:0;ollama stop qwen3.6:27b
+: 1787306731:0;ollama run deepseek-r1:8b
+: 1787306958:0;ollama stop deepseek-r1:8b
+: 1787306977:0;reboot
+: 1787323991:0;cd HyDE/Scripts
+: 1787324000:0;git pull origin master
+: 1787324059:0;cd .config/hypr
+: 1787324060:0;nvim .
+: 1787324134:0;./install.sh -r
+: 1787325043:0;hyprctl reload
+: 1787325090:0;cd .config/hypr
+: 1787325098:0;cd ~/.config/hypr
+: 1787325101:0;nvim .,
+: 1787325105:0;nvim .
+: 1787325283:0;rm -rf ~/.config/hyde/themes/*
+: 1787325301:0;./install.sh -r
+: 1787325317:0;cd ~/HyDE/Scripts
+: 1787325320:0;./install.sh -r
+: 1787325480:0;yay -Syu hyprutils hyprland hyprlang aquamarine\
+
+: 1787325507:0;yay -S hyprutils hyprland\
+
+: 1787325523:0;./install.sh
+: 1787325764:0;yay -Scc
+: 1787325786:0;yay -Syu hyprutils hyprland hyprlang aquamarine
+: 1787325801:0;./install.sh
+: 1787325939:0;ls /usr/lib/libhyprutils.so*
+: 1787325978:0;sudo ln -sf /usr/lib/libhyprutils.so.13 /usr/lib/libhyprutils.so.10\
+
+: 1787326009:0;hyde-shell reload
+: 1787326114:0;nano ~/.config/hyde/config.toml\
+
+: 1787326126:0;nvim ~/.config/hyde/config.toml\
+
+: 1787326182:0;hyde-shell reload
+: 1787326245:0;nvim ~/.config/hyde/config.toml\
+
+: 1787326305:0;rm -rf ~/.local/state/hyde/lua_state/*
+: 1787326315:0;rm -rf ~/.local/state/hyde/hyprland.conf
+: 1787326331:0;rm -rf ~/.local/state/hyde/config
+: 1787326352:0;git reset --hard HEAD
+: 1787326357:0;git pull
+: 1787326367:0;./install.sh -r
+: 1787326545:0;ls
+: 1787326551:0;./uninstall.sh
+: 1787326641:0;rm -rf ~/.config/cfg_backups\
+rm -rf ~/.local/share/fonts\
+rm -rf ~/.local/share/icons\
+rm -rf ~/.local/share/themes\
+rm -rf ~/.icons\
+rm -rf ~/.themes
+: 1787326667:0;rm -rf ~/.config/cfg_backups
+: 1787326685:0;rf ~/.local/share/fonts~
+: 1787326695:0;rm -rf ~/.local/share/fonts~
+: 1787326701:0;rm -rf ~/.local/share/icons
+: 1787326711:0;rm -rf ~/.local/share/themes
+: 1787326717:0;rm -rf ~/.icons
+: 1787326723:0;rm -rf ~/.themes
+: 1787326739:0;sudo mv /etc/pacman.conf.hyde.bkp /etc/pacman.conf
+: 1787326754:0;sudo mv /etc/sddm.conf.d/kde_settings.hyde.bkp /etc/sddm.conf.d/kde_settings.conf
+: 1787326913:0;awk '/^[^#]/ {print $1}' pkg_core.lst pkg_extra.lst
+: 1787326954:0;sudo pacman -Rns $(pacman -Qtdq)
+: 1787327055:0;exit
+: 1787327135:0;cd .config/hypr
+: 1787327142:0;cd ~/.config/hypr
+: 1787327144:0;nvim .
+: 1787327201:0;nvim ~/.local/share/hypr/hyprland.conf
+: 1787327386:0;ls
+: 1787327391:0;nvim hyprland.lua
+: 1787327464:0;rm ~/.local/share/hypr/hyprland.conf
+: 1787327547:0;echo
+: 1787327557:0;echo $XDG_CONFIG_HOME
+: 1787327674:0;ls
+: 1787327709:0;rm -rf .
+: 1787327721:0;rm -rf *
+: 1787327726:0;ls
+: 1787327771:0;cd ~/.config/hypr
+: 1787327773:0;nvim .
+: 1787327832:0;google-chrome-canary
+: 1787328575:0;ls
+: 1787328583:0;cd ~/.config/hypr
+: 1787328585:0;nvim .
+: 1787329057:0;ghostty +list-fonts
+: 1787329338:0;ghostty +show-config
+: 1787330087:0;fastfetch 
+: 1787330287:0;cd ~/.config/hypr
+: 1787330290:0;nvim .
+: 1787330511:0;sudo pacman -Syu
+: 1787330689:0;cd ~
+: 1787330691:0;fzf
+: 1787330854:0;waybar
+: 1787330992:0;cd .config/
+: 1787330997:0;cd hypr
+: 1787330998:0;nvim .
+: 1787331055:0;cd .config/hypr
+: 1787331056:0;nvim .
+: 1787331135:0;cd .config/hypr
+: 1787331136:0;nvim .
+: 1787331320:0;cd .config/waybar
+: 1787331322:0;ls
+: 1787331338:0;nvim .
+: 1787331424:0;cd .config/waybar
+: 1787331427:0;nvim .
+: 1787331622:0;cd waybar
+: 1787331625:0;ls
+: 1787331630:0;cd ~
+: 1787331635:0;cd waybar
+: 1787331638:0;ls
+: 1787332009:0;cd .local/share/waybar/
+: 1787332010:0;ls
+: 1787332016:0;nvim .
+: 1787333189:0;sudo systemctl enable ly@tty1.service
+: 1787333196:0;reboot
+: 1787333286:0;systemctl status display-manager.service
+: 1787333315:0;systemctl disable sddm.service
+: 1787333322:0;systemctl status display-manager.service
+: 1787333346:0;systemctl status ly.service
+: 1787333357:0;systemctl enable --now ly.service
+: 1787333376:0;systemctl enable --now ly@tty1.service
+: 1787333379:0;systemctl status display-manager.service
+: 1787333382:0;reboot
+: 1787333474:0;cd .config/
+: 1787333480:0;cd waybar
+: 1787333482:0;nvim .
+: 1787333758:0;reboot
+: 1787345412:0;cd .config/hypr
+: 1787345413:0;nvim .
+: 1787376788:0;cd .config/waybar
+: 1787376789:0;nvim .
+: 1787376819:0;cd ~/.config/waybar
+: 1787376821:0;nvim .
+: 1787377726:0;yay -S wttrbar
+: 1787377802:0;yay -S waybar-module-pacman-updates-git
+: 1787379189:0;cliphist
+: 1787379980:0;hyprctl reload
+: 1787380210:0;hyprctl exit
+: 1787380250:0;ls
+: 1787380255:0;cd ~/.config/hypr
+: 1787380257:0;nvim .
+: 1787380684:0;cd ~/.config/waybar
+: 1787380685:0;nvim .
+: 1787382079:0;rofi-theme-selector
+: 1787382271:0;btop
+: 1787382329:0;~
+: 1787382337:0;nvim .zshrc
+: 1787382369:0;exit
+: 1787382375:0;btop
+: 1787382387:0;cd ~
+: 1787382389:0;ls
+: 1787382393:0;ls -la
+: 1787382409:0;cat .zshenv
+: 1787382505:0;cd .config/zsh
+: 1787382507:0;nvim .
+: 1787382562:0;exit
+: 1787382565:0;btop
+: 1787382583:0;cd ~/.config/zsh/
+: 1787382586:0;nvim .
+: 1787382690:0;btop
+: 1787382750:0;gimp
+: 1787382757:0;sudo pacman -Syu gimp
+: 1787382937:0;ls
+: 1787382947:0;yay -Syu
+: 1787383211:0;awdwadawd
+: 1787383213:0;awd
+: 1787383214:0;wad
+: 1787383230:0;ls
+: 1787401482:0;cd ~/.config/waybar
+: 1787401483:0;ls
+: 1787401489:0;nvim .
+: 1787401818:0;cd ~/.config/cava/
+: 1787401819:0;ls
+: 1787401821:0;nvim .
+: 1787401882:0;cava
+: 1787597990:0;cd .config/hypr
+: 1787597992:0;nvim .
+: 1787598505:0;cd 
+: 1787598509:0;cd .config/hypr
+: 1787598510:0;nvim .
+: 1787598587:0;sudo nvim /etc/environment
+: 1787598774:0;cd .config/hypr
+: 1787598776:0;nvim .
+: 1787598890:0;rofi-theme-selector
+: 1787599131:0;cd ~/.config/rofi/
+: 1787599133:0;ls
+: 1787599136:0;nvim .
+: 1787600245:0;exit
+: 1787600401:0;cd ~/.config/waybar
+: 1787600402:0;nvim .
+: 1787600434:0;cd ~/.config/rofi/
+: 1787600435:0;ls
+: 1787600438:0;nvim .
+: 1787600577:0;chmod +x powermenu.sh
+: 1787600672:0;nvim .
+: 1787601752:0;sudo pacman -S aider
+: 1787601785:0;python -m pip install aider-install
+: 1787601809:0;sudo pacman -S python-aider-install
+: 1787601824:0;sudo pacman -S python-aider
+: 1787601980:0;pip install aider-chat
+: 1787602176:0;curl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | bash
+: 1787602440:0;ollama run qwen3.8:27b
+: 1787602458:0;sudo pacman -Syu
+: 1787602480:0;yay -Syuu
+: 1787602501:0;ollama update
+: 1787602505:0;ollama
+: 1787602560:0;yay -Syu
+: 1787602781:0;sudo pacman -Syu
+: 1787602796:0;flatpak update
+: 1787602842:0;ollama run qwen3.8:27b
+: 1787602877:0;curl -fsSL https://ollama.com/install.sh | sh
+: 1787602950:0;ollama run qwen3.8:27b
+: 1787603052:0;btop --force-utf 
+: 1787603765:0;ollama stop qwen3.8:27b
+: 1787603780:0;goose
+: 1787603851:0;ls
+: 1787603855:0;cd Repos/Tez
+: 1787603868:0;goose
+: 1787604047:0;ollama stop qwen3.8:27b
+: 1787604069:0;exit
+: 1787605466:0;ls
+: 1787605488:0;kitten themes
+: 1787605529:0;exit
+: 1787605549:0;kitten fonts
+: 1787605559:0;kitten --help
+: 1787605596:0;cd .config/kitty
+: 1787605598:0;nvim .
+: 1787605651:0;exit
+: 1787605663:0;cd .config/kitty
+: 1787605666:0;nvim .
+: 1787605753:0;kitten
+: 1787605798:0;kitten choose-fonts
+: 1787605815:0;exit
+: 1787605839:0;kitten choose-fonts
+: 1787605884:0;exit
+: 1787605911:0;cd .config/kitty
+: 1787605912:0;nvim .
+: 1787605931:0;exit
+: 1787605940:0;nvim .
+: 1787605953:0;whoami
+: 1787605956:0;exit
+: 1787606063:0;ghostty +list-fonts
+: 1787606343:0;ls
+: 1787606349:0;cd .config/kitty
+: 1787606351:0;nvim .
+: 1787607274:0;cd .config/waybar
+: 1787607276:0;nvim .
+: 1787607666:0;pipewire
+: 1787607670:0;wiremix
+: 1787608284:0;cd ~/.config/hypr
+: 1787608285:0;nvim .
+: 1787608837:0;hyprctl reload
+: 1787672827:0;ghostty +themes
+: 1787672895:0;ghostty +list-themes
+: 1787673046:0;goose
+: 1787673075:0;btop --force-
+: 1787673079:0;btop --force-utf 
+: 1787673090:0;cd Repos/Tez
+: 1787673093:0;goose
+: 1787674403:0;reboot
+: 1787682917:0;ls
+: 1787682921:0;cd Repos/Tez
+: 1787727277:0;nvim .
+: 1787727433:0;ghostty +list-fonts
+: 1787737073:0;yay -S minecraft-launcher
+: 1787737097:0;minecraft-launcher
+: 1787737295:0;btop --force-utf 
+: 1787868931:0;ls
+: 1788024350:0;cd Repos/Tez
+: 1788024352:0;nvim .
+: 1788024445:0;cd Repos/
+: 1788024450:0;cd Tez
+: 1788024453:0;lazygit
+: 1788024460:0;cd Repos/Tez
+: 1788024465:0;cmake --build Build/ -j 30
+: 1788024516:0;goose
+: 1788024524:0;btop --force-utf 
+: 1788088061:0;echo $GOOSE_MAX_TOKENS
+: 1788270780:0;btop --force-utf 
+: 1788271533:0;cd Repos/Tez
+: 1788271541:0;lazygit
+: 1788271545:0;cd Repos/Tez
+: 1788271547:0;cmake --build Build/ -j 30
+: 1788271557:0;nvim .
+: 1788346430:0;btop --force-utf 
+: 1788346719:0;sudo pacman -Syu
+: 1788346904:0;yay -Syu
+: 1788346978:0;flatpak update
+: 1788347007:0;reboot
+: 1788456213:0;cd Repos/Tez
+: 1788456215:0;nvim .
+: 1788465480:0;pacman -Qi vlc
+: 1788465503:0;yay -Syu
+: 1788465548:0;vlc
+: 1788465606:0;yay -S vlc-git
+: 1788466687:0;btop --force-utf 
+: 1788466985:0;vlc
+: 1788467067:0;yay -R vlc-git
+: 1788467077:0;vlc
+: 1788467085:0;sudo pacman -S vlc
+: 1788496876:0;vlc
+: 1788501891:0;btop --force-utf 
+: 1788501977:4;sudo pacman -S vlc-plugin-ffmpeg vlc-plugin-matroska vlc-plugin-x264 vlc-plugin-x265 vlc-plugin-ass vlc-plugin-srt
+: 1788504845:0;btop --force-utf 
+: 1788511885:0;ls
+: 1788512480:0;flatpak list
+: 1788512602:0;hyprshot
+: 1788512696:0;wl-clipboard
+: 1788512712:0;wl-cliphist
+: 1788512729:0;wl-clip-persist
+: 1788512817:0;yay -S hyprshot
+: 1788512847:0;hyprshot
+: 1788512917:0;hyprshot -m region
+: 1788620955:0;cd Repos/Tez
+: 1788620957:0;nvim .
+: 1788706376:0;cd Repos/Tez
+: 1788706381:0;nvim .
+: 1788710563:0;cd Repos/Tez
+: 1788710571:0;lazygit
+: 1788710576:0;cmake --build Build/ -j 30
+: 1788710767:0;btop --force-utf 
+: 1788879303:0;systemctl status blueman-mechanism.service
+: 1788879332:0;sudo systemctl enable --now blueman-mechanism.service
+: 1788879337:0;systemctl status blueman-mechanism.service
+: 1788894753:0;cd Repos/Tez
+: 1788894755:0;nvim .
+: 1788894809:0;cd Repos/Tez
+: 1788894819:0;cmake --build Build/ -j 30
+: 1788895237:0;nvim .
+: 1788895322:0;cmake --build Build/ -j 30
+: 1788948869:0;systemctl status blueman-mechanism.service
+: 1788948876:0;sudo systemctl enable --now blueman-mechanism.service
+: 1788948882:0;systemctl status blueman-mechanism.service
+: 1788948957:0;sudo systemctl enable --now blueman-mechanism.service
+: 1788948959:0;systemctl status blueman-mechanism.service
+: 1788951492:0;goose
+: 1788951540:0;btop --force-utf 
+: 1788951957:0;ollama stop qwen3.8:27b
+: 1788952011:0;echo  $GOOSE_MAX_TOKENS
+: 1788952141:0;echo $OLLAMA_CONTEXT_LENGTH
+: 1788952153:0;export OLLAMA_CONTEXT_LENGTH=32768
+: 1788952158:0;ollama serve
+: 1788952175:0;ollama restart
+: 1788952179:0;pkill ollama
+: 1788952188:0;sudo pkill ollama
+: 1788952246:0;goose
+: 1788952255:0;rmdir .goose
+: 1788952266:0;rmdir -rf .goose
+: 1788952278:0;rmdir -f .goose
+: 1788952283:0;rmdir --help
+: 1788952305:0;nautilus .
+: 1788952338:0;goose
+: 1788953256:0;ollama stop qwen3.8:27b
+: 1788953321:0;sudo pacman -S claude-code
+: 1788953328:0;sudo pacman -S claude
+: 1788953381:0;curl -fsSL https://claude.ai/install.sh | bash
+: 1788953401:0;claude --help
+: 1788953413:0;claude
+: 1788953504:0;rm -rf ~/.local/bin/claude
+: 1788953513:0;claude
+: 1788956684:0;nvim .
+: 1788956768:0;cmake --build Build/ -j 30
+: 1788958827:0;sudo pacman -S opencode
+: 1788959138:0;opencode
+: 1789099067:0;gcc --version
+: 1789099196:0;cd Repos/
+: 1789099207:0;git clone git@github.com:ggml-org/llama.cpp.git
+: 1789099261:0;git clone https://github.com/ggml-org/llama.cpp.git
+: 1789099297:0;cd llama.cpp/
+: 1789099298:0;ls
+: 1789099319:0;mkdir build
+: 1789099321:0;cd build
+: 1789099325:0;cmake ..
+: 1789099341:0;cmake --build . --config Release -j 30
+: 1789099355:0;btop --force-utf 
+: 1789099426:0;cd bin
+: 1789099428:0;ls
+: 1789099445:0;llama-cli --help
+: 1789099450:0;./llama-cli --help
+: 1789099506:0;cuda
+: 1789099515:0;nvidia-smi
+: 1789099556:0;cd ../..
+: 1789099560:0;cd build
+: 1789099584:0;cmake .. -DGGML_CUDA=ON
+: 1789099665:0;./bin/llama-cli
+: 1789099953:0;./bin/llama serve -hf ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF:IQ2_S
+: 1789100453:0;nvidia-smi
+: 1789102562:0;bin/llama-server -m ../../models/Qwen3.8-27B-GSQ-RCO-IQ3_S.gguf -c 131072 --rope-scaling yarn --rope-scale 4 --yarn-orig-ctx 32768
+: 1789102584:0;bin/llama-server -m ../models/Qwen3.8-27B-GSQ-RCO-IQ3_S.gguf -c 131072 --rope-scaling yarn --rope-scale 4 --yarn-orig-ctx 32768
+: 1789102617:0;cd Repos/Tez
+: 1789102622:0;cd ~/Repos/Tez
+: 1789102632:0;nvim opencode.json
+: 1789102675:0;opencode
+: 1789102819:0;btop --force-utf 
+: 1789102992:0;cd ../..
+: 1789102999:0;rm -rf llama.cpp/
+: 1789103018:0;sudo pacman -S llama-cpp ggml-cuda
+: 1789104648:0;llama-server -m ~/Models/Qwen3.8-27B-GSQ-RCO-IQ3_S-mtp.gguf -c 131072 --rope-scaling yarn --rope-scale 4 -ngl 999 -fa -ctk q8_0 -ctv q8_0
+: 1789104718:0;llama-server -m /path/to/qwen-model.gguf -c 131072 --rope-scaling yarn --rope-scale 4 -ngl 999 -fa on -ctk q8_0 -ctv q8_0
+: 1789104748:0;llama-server -m ~/Models/Qwen3.8-27B-GSQ-RCO-IQ3_S-mtp.gguf -c 131072 --rope-scaling yarn --rope-scale 4 -ngl 999 -fa on -ctk q8_0 -ctv q8_0
+: 1789104758:0;opencode
+: 1789107514:0;cd Tez
+: 1789107516:0;nvim .
+: 1789107714:0;cmake --build Build/ -j 30
+: 1789110835:0;systemctl status blueman-mechanism.service
+: 1789110857:0;systemctl enable --now blueman-mechanism.service
+: 1789153305:0;cd Repos/Tez
+: 1789153307:0;opencode
+: 1789153329:0;llama-server -m ~/Models/Qwen3.8-27B-GSQ-RCO-IQ3_S-mtp.gguf -c 131072 --rope-scaling yarn --rope-scale 4 -ngl 999 -fa on -ctk q8_0 -ctv q8_0
+: 1789154519:0;nvim .
+: 1789154967:0;ls
+: 1789154970:0;cd .cache
+: 1789154971:0;ls
+: 1789154972:0;cd ..
+: 1789154987:0;btop --force-utf 
+: 1789193963:0;cd Repos/Tez
+: 1789193964:0;nvim .
+: 1789194074:0;btop --force-utf 
+: 1789194083:0;lazygit
+: 1789194128:0;opencode
+: 1789194362:0;nohup llama-server -m ~/Models/Qwen3.8-27B-GSQ-RCO-IQ3_S-mtp.gguf -c 131072 --rope-scaling yarn --rope-scale 4 -ngl 999 -fa on -ctk q8_0 -ctv q8_0
+: 1789194408:0;nohup llama-server -m ~/Models/Qwen3.8-27B-GSQ-RCO-IQ3_S-mtp.gguf -c 131072 --rope-scaling yarn --rope-scale 4 -ngl 999 -fa on -ctk q8_0 -ctv q8_0 > llama.log 2>&1 &
+: 1789536761:0;systemctl enable --now blueman-mechanism.service
+: 1789536804:0;networkctl
+: 1789536821:0;blueman-adapters
+: 1789536895:0;cd Repos/Tez
+: 1789536898:0;lazygit
+: 1789536917:0;cd Repos/Tez
+: 1789536919:0;opencode
+: 1789536962:0;llama-server -m ~/Models/Qwen3.8-27B-GSQ-RCO-IQ3_S-mtp.gguf -c 131072 --rope-scaling yarn --rope-scale 4 -ngl 999 -fa on -ctk q8_0 -ctv q8_0 && opencode
+: 1789537001:0;llama-server -m ~/Models/Qwen3.8-27B-GSQ-RCO-IQ3_S-mtp.gguf -c 131072 --rope-scaling yarn --rope-scale 4 -ngl 999 -fa on -ctk q8_0 -ctv q8_0 &
+: 1789537050:0;llama-server -m ~/Models/Qwen3.8-27B-GSQ-RCO-IQ3_S-mtp.gguf -c 131072 --rope-scaling yarn --rope-scale 4 -ngl 999 -fa on -ctk q8_0 -ctv q8_0
+: 1789537064:0;llama-server -m ~/Models/Qwen3.8-27B-GSQ-RCO-IQ3_S-mtp.gguf -c 131072 --rope-scaling yarn --rope-scale 4 -ngl 999 -fa on -ctk q8_0 -ctv q8_0 &
+: 1789537069:0;llama-server -m ~/Models/Qwen3.8-27B-GSQ-RCO-IQ3_S-mtp.gguf -c 131072 --rope-scaling yarn --rope-scale 4 -ngl 999 -fa on -ctk q8_0 -ctv q8_0 
+: 1789537091:0;btop --force-utf 
+: 1789537373:0;cd ~
+: 1789537384:0;nvim start-opencode.sh
+: 1789537395:0;cd Repos/Tez
+: 1789537416:0;chmod +x ~/start-opencode.sh
+: 1789537427:0;~/start-opencode.sh
+: 1789539854:0;nvim ~/start-opencode.sh
+: 1789539881:0;nvim opencode.json
+: 1789539937:0;~/start-opencode.sh
+: 1789541917:0;cd Repos/Tez
+: 1789541918:0;nvim .
+: 1789569727:0;reboot
+: 1789700903:0;blueman-adapters
+: 1789700914:0;systemctl enable --now blueman-mechanism.service
+: 1789700920:0;blueman-adapters
+: 1789744530:0;hyprshot -m region
+: 1789752937:0;8000
+: 1789752940:0;hyprshot -m region
+: 1789777667:0;cd Repos/Rengine
+: 1789777668:0;ls
+: 1789777671:0;nvim .
+: 1791227659:0;yay -Syu
+: 1791227863:0;cd Repos/Rengine
+: 1791227868:0;lazygit
+: 1791227885:0;cd ../Tez/
+: 1791227887:0;lazygit
+: 1791227897:0;cd Repos/Tez
+: 1791227899:0;nvim .
+: 1791229993:0;flatpak update
+: 1791238954:0;sudo pacman -Syu
+: 1791238966:0;reboot
+: 1791254819:0;cd Repos/Tez
+: 1791254821:0;nvim .
+: 1791254926:0;cd Repos/Tez
+: 1791254933:0;lazygit
+: 1791299909:0;btop --force-utf 
+: 1791299950:0;sudo nvim /etc/vconsole.conf
+: 1791713677:0;cd Repos/
+: 1791713680:0;cd Tez
+: 1791713683:0;nvim .
+: 1791713756:0;cd Repos/Tez
+: 1791713760:0;lazygit
+: 1791713813:0;opencode
+: 1791713863:0;btop --force-utf 
+: 1791781356:0;~/start-opencode.sh
+: 1791823483:0;cmake --build Build/ -j 30
+: 1791824279:0;nvim .
+: 1791833357:0;cmake --build Build/ -j 30
+: 1791833827:0;~/start-opencode.sh
+: 1792059075:0;sudo nvim /etc/vconsole.conf
+: 1792059087:0;reboot
+: 1792059349:0;cd .config/waybar
+: 1792059351:0;nvim .
+: 1792063905:0;cd .config/waybar
+: 1792063908:0;nvim .
+: 1792063975:0;cd ../cava
+: 1792063976:0;ls
+: 1792063977:0;nvim .
+: 1792064023:0;cd ../waybar/
+: 1792064025:0;nvim .
+: 1792064237:0;cava
+: 1792064356:0;cava -p ~/.config/cava/config-waybar\
+
+: 1792064420:0;cd ../cava
+: 1792064422:0;nvim .
+: 1792065178:0;pkill cava
+: 1792065534:0;nvim cava.sh
+: 1792065747:0;chmod +x cava.sh
+: 1792065765:0;btop --force-utf 
+: 1792065781:0;pkill cava
+: 1792065979:0;cava.sh
+: 1792065984:0;./cava.sh
+: 1792066158:0;pkill -f cava
+: 1792066165:0;killall cava.sh
+: 1792066323:0;pkill -f cava
+: 1792066324:0;killall cava.sh
+: 1792066350:0;killall waybar
+: 1792066356:0;killall cava.sh
+: 1792066359:0;pkill -f cava
+: 1792066470:0;cd .config/waybar
+: 1792066471:0;nvim .
+: 1792066816:0;killall waybar
+: 1792066820:0;waybar
+: 1792067478:0;playerctl -l
+: 1792067606:0;waybar &
+: 1792067893:0;killall waybar
+: 1792067903:0;pkill -f cava
+: 1792067906:0;pkill -f cava.sh
+: 1792067911:0;btop --force-utf 
+: 1792067922:0;waybar &
+: 1792068120:0;cd .config/waybar
+: 1792068122:0;nvim .
+: 1792068338:0;cd ../cava
+: 1792068340:0;nvim .
+: 1792068756:0;ls
+: 1792072820:0;cd ~/Repos/Tez
+: 1792072824:0;cmake --build Build/ -j 30
+: 1792072857:0;cd ~/Repos/Tez
+: 1792072859:0;nvim .
+: 1792088995:0;btop --force-utf 
+: 1792089006:0;cd ~/Repos/Tez
+: 1792089009:0;lazygit
+: 1792089013:0;cd ~/Repos/Tez
+: 1792089020:0;nvim .
+: 1792091995:0;systemctl status blueman-mechanism.service
+: 1792092014:0;sudo systemctl restart blueman-mechanism.service
+: 1792137675:0;cd .config/cava
+: 1792137677:0;nvim .
+: 1792138243:0;ls
+: 1792138248:0;chmod +x cava.sh
+: 1792138360:0;cava.sh
+: 1792138365:0;./cava.sh
+: 1792152093:0;cd ../waybar/
+: 1792152094:0;ls
+: 1792152100:0;nvim .
+: 1792152580:0;btop
+: 1792415839:0;yay -Syu
+: 1792416600:0;sudo pacman -Syu
+: 1792416607:0;flatpak update
+: 1792417259:0;reboot
+: 1792524717:0;cd Repos/Tez
+: 1792582906:0;nvim .
+: 1792595059:0;lsblk
+: 1792595199:0;ls /
+: 1792595209:0;cd /mnt
+: 1792595211:0;ls
+: 1792595215:0;cd ..
+: 1792595221:0;cd ~
+: 1792912076:0;cd Repos/Tez
+: 1792912079:0;nvim .
+: 1792912111:0;cd Repos/Tez
+: 1792912114:0;lazygit
+: 1792912118:0;cd Repos/Tez
+: 1792912121:0;cmake --build Build/ -j 30
+: 1793034600:0;sudo pacman -S scrcpy v4l2loopback-dkms ffmpeg android-tools
+: 1793034667:0;sudo modprobe v4l2loopback devices=1 video_nr=0 card_label="Scrcpy_Webcam" exclusive_caps=1\
+
+: 1793034840:0;scrcpy --v4l2-sink=/dev/video0 --lock-video-orientation=3 --crop=1000:1800:0:230\
+
+: 1793034892:0;scrcpy --video-source=camera --camera-size=1920x1080 --camera-facing=front --v4l2-sink=/dev/video0 --no-playback\
+
+: 1793086538:0;cd Repos/Tez
+: 1793086540:0;nvim .
+: 1793778991:0;btop
+: 1793778999:0;cd Repos/Tez
+: 1793779014:0;nvim .
+: 1793779031:0;lazygit
+: 1793779035:0;cmake --build Build/ -j 30
+: 1793780858:0;cmake --build Build/ -j 30 --clean-first
+: 1793780883:0;cmake --build Build/ --clean-first
+: 1793780911:0;cmake --build Build/ -j 30 --clean-first
+: 1793781087:0;~/start-opencode.sh
+: 1793934413:0;cd Repos/Tez
+: 1793934417:0;lazygit
+: 1793934423:0;~/start-opencode.sh
+: 1793934437:0;cd Repos/Tez
+: 1793934438:0;~/start-opencode.sh
+: 1793934444:0;btop
+: 1793934471:0;cd Repos/Tez
+: 1793934472:0;nvim .
+: 1793934583:0;~/start-opencode.sh
+: 1793951259:0;cd Repos/Tez
+: 1793951272:0;lazygit
+: 1793951277:0;~/start-opencode.sh
+: 1793951298:0;btop
+: 1793951367:0;cmake --build Build/ -j 30
+: 1793951865:0;nvim .
+: 1793952277:0;doxygen
+: 1793952369:0;doxygen -g
+: 1793953335:0;~/start-opencode.sh
+: 1793966472:0;cd Repos/Tez
+: 1793966488:0;lazygit
+: 1793966495:0;~/start-opencode.sh
+: 1793966528:0;btop
+: 1793968032:0;nvim .
+: 1793981040:0;cmake --build Build/ -j 30
+: 1793981058:0;cmake --build Build/ --clean-first
+: 1793981085:0;cmake --build Build/ -j 30 --clean-first
+: 1794223800:0;cd Repos/Tez
+: 1794223805:0;nvim .
+: 1794228723:0;~/start-opencode.sh
+: 1794228730:0;lazygit
+: 1794230499:0;cd ~/.config/hypr
+: 1794230501:0;nvim .
+: 1794257731:0;btop
+: 1794258063:0;python Scripts/CreateNewTarget.py
+: 1794258211:0;exit
+: 1794258379:0;cd ~/Repos/Rengine
+: 1794258384:0;nvim .
+: 1794262487:0;cd /tmp
+: 1794262489:0;ls
+: 1794262497:0;cd opencode/
+: 1794262500:0;ls
+: 1794262568:0;cmake --build Build/ -j 30 
+: 1794262588:0;ls
+: 1794262592:0;cd Build
+: 1794262593:0;ls
+: 1794262607:0;cd Binaries
+: 1794262613:0;cd ../Binaries
+: 1794262616:0;cd ..
+: 1794262619:0;ls
+: 1794262633:0;cd Build
+: 1794262635:0;ls
+: 1794262651:0;cd GameApplication/
+: 1794262653:0;ls
+: 1794262668:0;./tez-game-application
+: 1794285547:0;nvim .
+: 1794288093:0;~/start-opencode.sh
+: 1794310307:0;cmake --build Build/ -j 30 
+: 1794310346:0;./Build/GameApplication/tez-game-application
+: 1795372386:0;btop
+: 1795372405:0;cd Repos/Tez
+: 1795372410:0;~/start-opencode.sh
+: 1795411775:0;lspci
+: 1795411815:0;hyprctl monitors all
+: 1795411882:0;cd .config/hypr
+: 1795411886:0;nvim .
+: 1795412723:0;hyprcursor-util
+: 1795420441:0;btop
+: 1795517523:0;cd Repos/Tez
+: 1795517524:0;lazygit
+: 1795517529:0;cd Repos/Tez
+: 1795517534:0;~/start-opencode.sh
+: 1795517562:0;cd  Repos/Tez/
+: 1795517566:0;nvim .
+: 1795517684:0;cd Build
+: 1795517685:0;ls
+: 1795517697:0;cd Editor
+: 1795517699:0;ls
+: 1795517704:0;cd ..
+: 1795517708:0;ls -la
+: 1795517721:0;cd Application/
+: 1795517722:0;ls
+: 1795517729:0;cd ..
+: 1795517731:0;ls
+: 1795517734:0;ls -l
+: 1795517738:0;ls -la
+: 1795517754:0;cd GameApplication/
+: 1795517756:0;ls
+: 1795517760:0;./tez-game-application
+: 1795518261:0;nvim ~/start-opencode.sh
+: 1795518509:0;~/start-opencode.sh
+: 1795519008:0;waydroid
+: 1795519060:0;waydroid stp[
+: 1795519064:0;waydroid stop
+: 1795522237:0;./tez-game-application
+: 1795528547:0;cd Build/GameApplication/
+: 1795528553:0;ls
+: 1795528571:0;./tez-game-application
+: 1795528618:0;cd ../..
+: 1795528621:0;cmake --build Build/ -j 30 
+: 1795528631:0;./tez-game-application
+: 1795529416:0;cd ../..
+: 1795529418:0;cmake --build Build/ -j 30 
+: 1795529424:0;./tez-game-application
+: 1795614366:0;btop
+: 1795614372:0;cd Repos/Tez
+: 1795614374:0;nvim .
+: 1795614422:0;cd Repos/Tez
+: 1795614426:0;~/start-opencode.sh
+: 1795614798:0;lazygit
+: 1796461245:0;ls
+: 1796461275:0;ls -la
+: 1796461321:0;cd .ssh
+: 1796461325:0;ls
+: 1797346970:0;yay -Syu
+: 1797350103:0;pkill waybar
+: 1797350105:0;yay -Syu
+: 1797350131:0;reboot
+: 1797351140:0;~/start-opencode.sh
+: 1797358374:0;nvim start-opencode.sh
+: 1797358571:0;btop
+: 1797358578:0;cd Repos/Tez
+: 1797358582:0;~/start-opencode.sh
+: 1797358684:0;llama-server -m ~/Models/Qwen3.8-27B-GSQ-RCO-IQ3_S-mtp.gguf -c 131072 --rope-scaling yarn --rope-scale 4 -ngl 999 -fa on -ctk q8_0 -ctv q8_0 
+: 1797358716:0;[200~llama-server -m ~/Models/Qwen4-35B-A3B-Ora-3.5bpw-00001-of-00002.gguf --mmproj ~/Models/mmproj-Qwen4-35B-A3B-BF16.gguf -c 131072 --rope-scaling yarn --rope-scale 4 -ngl 999 -fa on -ctk q8_0 -ctv q8_0 --jinja > llama-server.log 2>&1 &
+: 1797358772:0;llama-server -m ~/Models/Qwen4-35B-A3B-Ora-3.5bpw-00001-of-00002.gguf --mmproj ~/Models/mmproj-Qwen4-35B-A3B-BF16.gguf -c 131072 --rope-scaling yarn --rope-scale 4 -ngl 999 -fa on -ctk q8_0 -ctv q8_0 --jinja > llama-server.log 
+: 1797359143:0;nvim .
+: 1797359314:0;~/start-opencode.sh
+: 1797359390:0;llama-server -m ~/Models/Qwen4-35B-A3B-Ora-3.5bpw-00001-of-00002.gguf --mmproj ~/Models/mmproj-Qwen4-35B-A3B-BF16.gguf -c 131072 --rope-scaling yarn --rope-scale 4 -ngl 999 -fa on -ctk q8_0 -ctv q8_0 --jinja > llama-server.log 
+: 1797359421:0;cat opencode.json
+: 1797359432:0;nvim .
+: 1797359472:0;~/start-opencode.sh
+: 1797359734:0;llama-server -m ~/Models/Qwen4-35B-A3B-Ora-3.5bpw-00001-of-00002.gguf --mmproj ~/Models/mmproj-Qwen4-35B-A3B-BF16.gguf -c 1048576 --rope-scaling yarn --rope-scale 4 -ngl 999 -fa on -ctk q8_0 -ctv q8_0 --jinja > llama-server.log 
+: 1797952943:0;ls
+: 1797952955:0;ls -la .config/
+: 1797952980:0;ls -l
+: 1797952988:0;ls -l .config
+: 1797953008:0;cd .config/
+: 1797953009:0;ls
+: 1797953015:0;nvim .gitignore
+: 1797953034:0;lazygit
+: 1797953180:0;git init
+: 1797953196:0;nvim .gitignore
+: 1797953253:0;ls -la .config/
+: 1797954674:0;cd .config/
+: 1797954688:0;git commit -m "aaa"
+: 1797954700:0;git status
+: 1797954704:0;git add nvim/
+: 1797954814:0;ls -a
+: 1797955001:0;pacman -S chezmoi
+: 1797955005:0;sudo pacman -S chezmoi
+: 1797955206:0;nautilus .
+: 1797955258:0;cd ..
+: 1797955376:0;chezmoi init
+: 1797955453:0;cat << 'EOF' > "$(chezmoi source-path)/.chezmoi.toml.tmpl"\
+{{- $gpu := promptStringOnce . "gpu" "GPU vendor (nvidia/amd/intel)" -}}\
+\
+[data]\
+    gpu = {{ $gpu | quote }}\
+\
+[edit]\
+    command = "nvim"\
+EOF
+: 1797955456:0;ls
+: 1797955468:0;ls -la
+: 1797955506:0;chezmoi init
+: 1797955565:0;chezmoi add ~/.config/zsh ~/.config/starship.toml ~/.config/ghostty ~/.config/kitty \\
+            ~/.config/nvim ~/.config/vim ~/.config/coc
+: 1797955598:0;chezmoi add ~/.config/zsh ~/.config/ghostty ~/.config/kitty ~/.config/nvim ~/.config/vim ~/.config/coc

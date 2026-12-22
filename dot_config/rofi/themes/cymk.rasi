@@ -1,0 +1,95 @@
+/**
+ * CMYK Dark Theme for Rofi
+ * Pure black background, white text, and Cyan/Magenta/Yellow accents.
+ */
+
+* {
+    /* Color Palette */
+    bg:           #000000;
+    fg:           #FFFFFF;
+    cyan:         #00FFFF;
+    magenta:      #FF00FF;
+    yellow:       #FFFF00;
+    gray:         #444444;
+
+    /* Global Defaults */
+    background-color: @bg;
+    text-color:       @fg;
+    font:             "0xProto Nerd Font Mono 10";
+}
+
+window {
+    background-color: @bg;
+    border:           1px;
+    border-color:     @fg;
+    padding:          15px;
+    width:            35%;
+}
+
+mainbox {
+    background-color: transparent;
+    children:         [ inputbar, listview ];
+    spacing:          10px;
+}
+
+inputbar {
+    background-color: transparent;
+    children:         [ prompt, entry ];
+    border:           0px 0px 2px 0px;
+    border-color:     @yellow;
+    padding:          0px 0px 8px 0px;
+}
+
+prompt {
+    background-color: transparent;
+    text-color:       @yellow;
+    padding:          0px 15px 0px 5px;
+    font:             "JetBrains Mono Bold 12";
+}
+
+entry {
+    background-color: transparent;
+    text-color:       @fg;
+    placeholder:      "Search...";
+    placeholder-color: @gray;
+}
+
+listview {
+    background-color: transparent;
+    lines:            8;
+    spacing:          4px;
+    scrollbar:        false;
+    border:           0px;
+}
+
+element {
+    background-color: transparent;
+    padding:          2px 5px;
+    border:           1px;
+    border-color:     transparent;
+}
+
+element normal.normal, 
+element alternate.normal {
+    background-color: @bg;
+    text-color:       @fg;
+}
+
+element selected.normal {
+    background-color: @bg;
+    text-color:       @magenta;
+    border:           0px 0px 1px 1px;
+    border-color:     @magenta; 
+}
+
+element-text {
+    background-color: inherit;
+    text-color:       inherit;
+    vertical-align:   0.5;
+}
+
+element-icon {
+    background-color: inherit;
+    size:             1.2em;
+    padding:          0px 10px 0px 0px;
+}

@@ -1,0 +1,14 @@
+{
+  "pulseaudio#microphone": {
+    "format": "{format_source} {source_volume}",
+    "rotate": 0,
+    "format-source": "\udb80\udf6c",
+    "format-source-muted": "\uf131",
+    "on-click": "ghostty --class=wiremix-float -e wiremix",
+    "on-click-middle": "wpctl set-mute @DEAFULT_AUDIO_SOURCE@ toggle",
+    "on-scroll-up": "wpctl set-volume @DEFAULT_AUDIO_SOURCE@ 5%+",
+    "on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SOURCE@ 5%-",
+    "tooltip-format": "{format_source} {source_desc} // {source_volume}%",
+    "scroll-step": 5
+  }
+}

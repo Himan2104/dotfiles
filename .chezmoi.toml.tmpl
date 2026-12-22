@@ -1,0 +1,7 @@
+{{- $gpu := promptStringOnce . "gpu" "GPU vendor (nvidia/amd/intel)" -}}
+
+[data]
+    gpu = {{ $gpu | quote }}
+
+[edit]
+    command = "nvim"

@@ -1,0 +1,7 @@
+{
+"custom/cava": {
+    "exec": "~/.config/cava/cava.sh",
+    "format": "{}",
+    "tooltip": false
+}
+}
